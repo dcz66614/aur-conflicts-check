@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{hyperref}
+\title{Absent-Name \texttt{Conflicts} Declarations in the AUR:\\
+Orphaned Declarants, a Maintained Baseline, and Migration Semantics}
+\author{P175 silent-contract study}
+\date{27 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Pacman triggers a package conflict only against an installed
+package. If the named conflicting package has been renamed or
+deleted, the conflict cannot trigger against any package
+installable from that inventory, and nothing anywhere reports
+this (it can still fire against a locally installed old copy): the declaring package still builds, installs and
+lists green. We measure absent-name declarations in the Arch User
+Repository (AUR) for orphaned packages (no maintainer); a
+maintained baseline below shows the rate is not orphan-specific,
+and many cases are deliberate rename/migration semantics. In a frozen
+2026-12-27 snapshot of AUR metadata plus official
+core/extra/multilib databases, a pilot of 36 orphaned
+\texttt{Conflicts} declarants confirmed 6 with at least one target
+absent from every name/provides inventory; the main sample of the
+next 240 declarants confirmed 24/240 (10.0\%, Wilson 95\% interval
+6.81\%--14.45\% as model-based reordering uncertainty over the
+frozen frame), with 239/240 conclusive. A descriptive epoch-fixed census of
+all 4{,}873 orphaned declarants in the same snapshot gives
+503/4{,}873 (10.3\%; frozen strict count 503/4{,}871), versus
+maintained declarants 4{,}628/45{,}730 (10.1\%). Excluding
+replaces-only migration units, the conservative sensitivities are
+main 19/240 (7.9\%), orphan census 433/4{,}873 (8.9\%) and
+maintained 3{,}999/45{,}730 (8.7\%). We ship a supplied-snapshot checker,
+\texttt{aur-conflicts-check}. The estimand is orphaned declarants
+in the frozen snapshot only, not AUR-wide prevalence.
+\end{abstract}
+
+\section{Mechanism}
+An AUR package declares \texttt{Conflicts} entries such as
+\texttt{'foo-git'} in its PKGBUILD, typically to keep sibling
+variants of the same software from being installed together.
+Unlike required dependencies, which pacman and makepkg validate at
+install time, a conflict is only ever checked against packages
+actually being installed. If the sibling variant is renamed or
+deleted from the AUR and the official repositories, the conflict
+has no inventory counterpart: no tool flags it, and the
+declaration may be stale. It is not wholly vacuous, however:
+it still fires against a locally installed old package (built
+earlier or installed with \texttt{pacman -U}), and
+\texttt{replaces}+\texttt{conflicts} against an old name is
+often deliberate rename/migration semantics. For orphaned
+packages there is no maintainer to receive even an anecdotal
+report, although our maintained baseline (below) shows
+orphanhood is not the driver. The mechanism is
+known anecdotally; what was missing is a frozen-frame prevalence
+measurement. It is distinct from our P146 study of unresolvable
+\texttt{optdepends} names (22/240) and from P174 Homebrew
+conflicts (0/36): here the field is \texttt{Conflicts} and the
+failure mode is a declaration with no current inventory
+counterpart, not a feature that cannot be installed.
+
+\section{Method}
+The pilot protocol was frozen and hashed (SHA-256 37f71e00\ldots)
+before any target resolution; an earlier v1 (Factorio) was
+abandoned pre-outcome because its list API lacks dependency
+fields. We froze one snapshot on 2026-12-27: the AUR extended
+metadata file (131{,}732 records, SHA-256 ae073f3a\ldots) and the
+official core, extra and multilib repository databases. The
+official databases are the same-day P146 snapshot reused because
+the mirror download stalled, which we disclose; their hashes are
+identical to P146's. The resolution inventory is all AUR package
+names, AUR provides names, official names (core 300, extra
+15{,}362, multilib 184) and official provides names (352, 7{,}068,
+177 frozen; epoch-fixed extra 7{,}071, multilib 179), 182{,}063
+names frozen and 182{,}068 epoch-fixed. A declarant is an orphaned package
+(Maintainer null) with at least one supported \texttt{Conflicts}
+entry: a lowercase package name matching
+\texttt{\^{}[a-z0-9][a-z0-9@.\_+-]*} with an optional version
+constraint, excluding self-conflicts. Presence of the name is the
+estimand; constraint satisfiability is not assessed. There are 4{,}871 frozen declarants (4{,}873 epoch-fixed). Declarants were ordered by SHA-256 of
+\texttt{"p175:"} plus name; the pilot took the first 36 and the
+main study the next 240, with no pooling. A unit is confirmed (F)
+if at least one supported target is absent from the full
+inventory, negative (N) if all are present with no unsupported
+entries, and unresolved (U) if no target is absent but unsupported
+entries sit alongside supported ones. The pre-registered
+sensitivity count requires a non-soname absent target (no
+\texttt{.so}). Synthetic controls (12 cases) and replay of the
+first six pilot units from the saved snapshot files were required
+to pass exactly, and did (12/12, 6/6). We disclose that there is
+no separate main-protocol document: the main study reused the
+frozen pilot classifier and snapshot on the next 240 hash-order
+declarants, and the pilot script computed all declarant classes
+in memory during selection, although only pilot outcomes were
+printed or persisted at that stage; main outcomes were therefore
+not blind in the strong sense.
+
+\section{Results}
+Pilot: F 6/36, N 30, U 0, conclusive 36/36, bounds [6/36, 6/36],
+sensitivity 6/36; 45 supported entries, 6 absent; additional pool
+4{,}835. All pilot gates passed. Main: F 24/240 (10.0\%), N 215,
+U 1, conclusive 239/240, bounds [24/240, 25/240], sensitivity
+24/240; 304 supported entries, 33 absent, all distinct. The
+Wilson interval (6.81\%--14.45\%) expresses model-based
+reordering uncertainty over the frozen frame, not sampling error
+of a census and not AUR-wide prevalence over time. The single U
+unit is \texttt{xf86-video-rendition}: its supported entry
+\texttt{xorg-server<1.19} is present, but two
+\texttt{X-ABI-VIDEODRV\_VERSION} entries are unsupported by the
+strict name regex. As a descriptive consistency check, a census
+of all 4{,}873 epoch-fixed declarants in the same snapshot
+(including pilot and main, so not independent evidence) gives
+F 503 (10.3\%), N 4{,}362, U 8, sensitivity 503; 6{,}182 supported
+entries, 630 absent. The frozen strict census was F 503/4{,}871,
+N 4{,}360, entries 6{,}180. Maintained declarants: F 4{,}628/45{,}730
+(10.1\%), N 41{,}023, U 79. Migration-adjusted (replaces-only
+excluded): orphan census 433/4{,}873 (8.9\%, 70 flip units),
+maintained 3{,}999/45{,}730 (8.7\%, 629 flip units).
+
+A taxonomy audit of the 24 main F units rules out parser and
+inventory artifacts: of the 33 absent targets, 0 are soname-like,
+0 are case variants of an existing name, 0 are present only under
+a loose provides parse (uppercase/\texttt{.so} forms; 529
+such names remain loose-only after the epoch fix, 534 frozen), 0 are group names, and 0 are
+PackageBase-only names; expanding the inventory by loose provides,
+groups or PackageBases flips 0 of the 276 sampled units. Six
+absent entries in five units appear in some package's
+\texttt{Replaces} list; \texttt{Replaces} is not \texttt{Provides}, so those names
+remain uninstallable from the inventory; but
+\texttt{replaces}+\texttt{conflicts} against an old name is
+usually deliberate migration semantics (three declarants
+replace the very name they conflict with; official
+\texttt{lxterminal} replaces+conflicts
+\texttt{lxterminal-gtk3}), so excluding such units gives
+19/240 (7.9\%) main and 5/36 pilot, our conservative
+staleness sensitivity. Qualitatively,
+18/33 absent targets are direct stem variants of the declarant
+(\texttt{-git}/\texttt{-bin}/\texttt{-svn}/\texttt{-hg}, toolkit
+or format variants such as \texttt{lxterminal-gtk2} conflicting
+with the deleted \texttt{lxterminal-gtk3}) and 15/33 are non-stem names (e.g.\ \texttt{python-magic-git}
+against \texttt{python-file-magic}); name similarity alone
+does not prove same project, and we claim no more than that.
+Absent targets appear in the declarant's own Depends 0/33,
+OptDepends 0/33, Provides 0/33 and Replaces 3/33. The
+240 main units span 230 distinct PackageBases and the 24 F units
+24 distinct, so the result is not a split-package cluster
+artifact (descriptive base-level rate 24/230).
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrr}
+Sample & F & N & U & Conclusive\\
+Pilot (positions 1--36) & 6/36 & 30 & 0 & 36/36\\
+Main (positions 37--276) & 24/240 & 215 & 1 & 239/240\\
+Census epoch-fixed, descriptive & 503/4{,}873 & 4{,}362 & 8 & 4{,}865/4{,}873\\
+\end{tabular}
+\caption{Confirmed (F), negative (N) and unresolved (U) counts.
+Main Wilson 95\% interval 6.81\%--14.45\% (model-based reordering
+uncertainty, frozen frame only).}
+\end{table}
+
+\section{Limitations}
+Presence only: version constraints on \texttt{Conflicts} entries
+are not assessed, so a present name whose constraint can never be
+satisfied counts as negative. A name available only in an
+unofficial repository counts as absent. \texttt{\%REPLACES\%} is
+not treated as a provider (sensitivity above). The snapshot is a
+single day, and the official databases were reused from the
+same-day P146 snapshot. The strict entry parser drops 529
+loose-only provides names epoch-fixed (534 frozen) on this snapshot; none affects the
+sampled units, but on other snapshots strict mode can over-report
+F, so the checker offers a loose-provides flag. Main outcomes
+were not blind in the strong sense (Method). The estimand is
+orphaned declarants in this frozen snapshot, not all AUR packages
+and not prevalence over time. An absent \texttt{Conflicts} target is not a build, install
+or runtime failure. If the conflicting software returns under
+that name or is installed locally, the conflict fires as
+declared; the cost is only a stale declaration with no current
+inventory counterpart, and in replaces cases not even that.
+Maintained declarants in the same snapshot show essentially
+the same rate (F 4,628/45,730, 10.1\%, epoch-fixed), so no
+orphan-specific excess is claimed. Epoch versions
+(\texttt{name<1:2.0}) are legal; the frozen regex rejected
+them, and an epoch-fixed recount leaves pilot/main unchanged
+while moving census N to 4,362 and the universe to 182,068.
+
+\section{Artifact}
+\texttt{aur-conflicts-check} takes supplied snapshot files only
+(no network; \texttt{--timeout} is accepted and validated but
+never consumed), checks a single package or aggregates over
+orphaned declarants, accepts official \texttt{.db} files and/or
+plain official-names files, emits JSON, and fails closed on
+missing or corrupt inputs (exit 2; F/N/U results exit 0). Thirteen
+unit tests cover parsing, single-package F/N/U, self-conflict
+exclusion, soname sensitivity, aggregate orphan filtering, the
+names-file route, loose-provides mode, and fail-closed behaviour;
+a smoke run on the study snapshot reproduced the pilot F unit
+\texttt{pylote-git} (absent \texttt{pylote}) and the main U unit.
+\texttt{scripts/verify.py} recounts pilot, main, census and the
+taxonomy audit from the raw snapshot and asserts every number in
+this paper. This PDF is a plain render of the \LaTeX{} source
+produced without a TeX engine (none is installed in the build
+environment); layout is plain, content is the paper's.
+
+\begin{thebibliography}{9}
+\bibitem{aurmeta} Arch User Repository, extended package
+metadata (\texttt{packages-meta-ext-v1.json.gz}),
+https://aur.archlinux.org/packages-meta-ext-v1.json.gz,
+snapshot 2026-12-27, SHA-256 ae073f3a\ldots
+\bibitem{pkgbuild} Arch Linux, PKGBUILD(5) manual page,
+\texttt{conflicts} array semantics,
+https://man.archlinux.org/man/PKGBUILD.5.en, read 2026-12-27.
+\bibitem{pacman} Arch Linux, pacman(8): conflicts are checked
+against installed packages at transaction time.
+https://man.archlinux.org/man/pacman.8.en, read 2026-12-27.
+\bibitem{repos} Arch Linux official repositories core, extra,
+multilib databases, https://geo.mirror.pkgbuild.com/, snapshot
+2026-12-27 via the same-day P146 snapshot (hashes in study
+summary).
+\bibitem{aurguide} Arch Linux, AUR submission guidelines:
+replaces only for renamed packages; alternate versions use
+conflicts. https://wiki.archlinux.org/title/AUR_submission_guidelines,
+read 2026-12-27.
+\bibitem{namcap} Arch Linux, namcap package analysis tool
+(single-package scope). https://man.archlinux.org/man/namcap.1.en,
+read 2026-12-27.
+\bibitem{wilson} E.~B. Wilson, Probable inference, the law of
+succession, and statistical inference, JASA 22 (1927) 209--212.
+\end{thebibliography}
+
+\end{document}

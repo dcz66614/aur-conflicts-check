@@ -1,0 +1,3915 @@
+[
+  {
+    "name": "schemes-git",
+    "version": "0.1.0.r49.gac770bb-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "schemes",
+        "name": "schemes"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01a3c19ad5dec108ddea6097a56c2b57a0a0c7d965702def2c12b1da63da94ca"
+  },
+  {
+    "name": "bolt-launcher-bin",
+    "version": "0.20.6-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "bolt-launcher",
+        "name": "bolt-launcher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01b559bec873f4edb5e7d9422b49b75ed7c56505eac84dac4f0fbdecb394eeeb"
+  },
+  {
+    "name": "tran-git",
+    "version": "0.1.43.r116.g67eb418-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tran",
+        "name": "tran"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01b5c6fcbc1ccc5c2c55e5a2e7e3baa7087fa6637e221df3fc86a3276752b96c"
+  },
+  {
+    "name": "the-way-git",
+    "version": "0.20.3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "the-way",
+        "name": "the-way"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01be6187ea70db26ab5969c973635a28b786b8070d3238deba99cc8e29f07f83"
+  },
+  {
+    "name": "jsonbox-bin",
+    "version": "2.3.4-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "jsonbox",
+        "name": "jsonbox"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01c99eea42189a4625168d00ac8441983544ecc53fb754060f0cf2c7bd2f70b7"
+  },
+  {
+    "name": "yanu-cli-bin",
+    "version": "0.10.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yanu-cli",
+        "name": "yanu-cli"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01cdb2a2301fc56bfd382ba86c74b429bbfe278ef777f677d4b8081c426be66a"
+  },
+  {
+    "name": "neix",
+    "version": "0.1.5-4",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neix-git",
+        "name": "neix-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01de7b9e7a13cea530dfd665da4a4730c3dd45366f513c1a25de2a7c296ff3e2"
+  },
+  {
+    "name": "gslx680-acpi-dkms-git",
+    "version": "r149.667efce-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gslx680-acpi",
+        "name": "gslx680-acpi"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01e2339b525985d342612579f97722a8a581f8c138286d86c0eae4a7c0512204"
+  },
+  {
+    "name": "vim-256noir-git",
+    "version": "r15.e8668a1-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vim-256noir",
+        "name": "vim-256noir"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01ecfc8e60e341c78b6b853087cbf78159ff38d9c953198d3f30987ec59a52f4"
+  },
+  {
+    "name": "librefancontrol-bin",
+    "version": "1.0.5-5",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "librefancontrol",
+        "name": "librefancontrol"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "020050d8034156958db1af79451f6492cb6a54891fd7fd4d92ad172e09226734"
+  },
+  {
+    "name": "indicator-sensors-git",
+    "version": "0.9.r13.gab4487f-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "indicator-sensors",
+        "name": "indicator-sensors"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0202a90be6df1c3e9b15caead2b458692fae33190c5ed428cfdd7235edb29269"
+  },
+  {
+    "name": "freedomgpt-git",
+    "version": "3.0.2.r0.gd138af7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "freedomgpt",
+        "name": "freedomgpt"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0212871d3e59fd41f1df4f2cd44c7cadf09e73c213abfcc13fcfd86f1babafc9"
+  },
+  {
+    "name": "mxnet-cuda-git",
+    "version": "2.0.0.r11770.7d84b59845-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mxnet",
+        "name": "mxnet"
+      },
+      {
+        "entry": "mxnet-cuda",
+        "name": "mxnet-cuda"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0222f86d870719d07e25a9bbb9cf89941d15916a503941304326fc136d87780a"
+  },
+  {
+    "name": "canonical-multipass-git",
+    "version": "1.12.0.r226.g50ed575c-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "poco",
+        "name": "poco"
+      },
+      {
+        "entry": "libssh",
+        "name": "libssh"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "022bd9f9f3cca5c1d3762557cc42d286e47a6588525eb330c6a363b3d0fe9997"
+  },
+  {
+    "name": "wiringop-orangepipc2-git",
+    "version": "2.46.r39.39e6dce-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "wiringop-orangepipc2",
+        "name": "wiringop-orangepipc2"
+      },
+      {
+        "entry": "wiringop",
+        "name": "wiringop"
+      },
+      {
+        "entry": "wiringpi",
+        "name": "wiringpi"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "023590dd55f7c89f4738e241aeac9f935954e62aa9769e4b3200d3decd28a5e7"
+  },
+  {
+    "name": "mpd-youtube-dl",
+    "version": "0.21.16-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mpd",
+        "name": "mpd"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "023e2ce880222c701f8c3a906ee946fc0d61d1beda708a35700af4dbeecf4431"
+  },
+  {
+    "name": "planner9-git",
+    "version": "20111207-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "planner9",
+        "name": "planner9"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02439d4d5a1500279e69f76c3c496c3b0640810e0aec8344071d60b62ea6393a"
+  },
+  {
+    "name": "grcov-git",
+    "version": "0.5.5.519-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "grcov",
+        "name": "grcov"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "025357061cf192caa130eb3ead0715e3ecff61cba9833acf4aac1629940f1d17"
+  },
+  {
+    "name": "gepetto-viewer-git",
+    "version": "5.0.0.r723.cc3dd87-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gepetto-viewer",
+        "name": "gepetto-viewer"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02552e89727ae3a47fb3354884d68ad1a1efb387a92b5bf8854e4f000562657c"
+  },
+  {
+    "name": "tesseract-data-kir-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-kir",
+        "name": "tesseract-data-kir"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "025913fe7dd94d565978bcada745a963137e2e652e104d86e56742726098ce78"
+  },
+  {
+    "name": "kotatogram-desktop-git",
+    "version": "1.5.0.4.r1004.ge30c185-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kotatogram-desktop",
+        "name": "kotatogram-desktop"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "026dde14d4e38edd94008863724c621f579ad3d3a7c9d26f50ad82526365bc01"
+  },
+  {
+    "name": "am2rlauncher-git",
+    "version": "2.2.0.r115.dd0e691-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "am2rlauncher",
+        "name": "am2rlauncher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02715e84a1c6403ebc5dc50efe6e2b34f4aa2d67f1655469ce7331f430b90875"
+  },
+  {
+    "name": "nodebox",
+    "version": "3.0.50-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "nodebox-git",
+        "name": "nodebox-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "027561602d98bff1d81d357e1a101ba0d8095f273ecd9e4826367baa96838b4f"
+  },
+  {
+    "name": "xmonad-cinnamon-git",
+    "version": "r2.cd41608-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "xmonad-cinnamon",
+        "name": "xmonad-cinnamon"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "027c79bcca673ae0fe2ecaea1614cf147f66091ec66e424e2be703490fdf9511"
+  },
+  {
+    "name": "ntfs3-dkms-git",
+    "version": "1:6.5.r0.g44b4494-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ntfs3",
+        "name": "ntfs3"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "027cb442065b887b193340410e3f98b26b51109bd7a979a8dc2c486e548bb00f"
+  },
+  {
+    "name": "textedit-classic.app",
+    "version": "0.95_pre20100427-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "textedit.app",
+        "name": "textedit.app"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "028ddc2a109d7a430fc069fa1ee198503ea3db11ce4c4f8644eb62f16cee1ced"
+  },
+  {
+    "name": "vulkan-utility-libraries-git",
+    "version": "1.3.292.r0.g45b8815-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vulkan-utility-libraries",
+        "name": "vulkan-utility-libraries"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02941b186cd5299ded2f315ee2aa0a2ce1a0fd31347702ebb7ba77c8c477f0f2"
+  },
+  {
+    "name": "python-modbus-tk",
+    "version": "1.1.2-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-modbus-tk-git",
+        "name": "python-modbus-tk-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02992881b80d8800247ba5898c83659421c7ac9f1a23f57a0b1d346d4deedf83"
+  },
+  {
+    "name": "clash-meta-alpha-git",
+    "version": "2024032914.72d09482-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "clash-meta",
+        "name": "clash-meta"
+      },
+      {
+        "entry": "clash-meta-alpha",
+        "name": "clash-meta-alpha"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02b660aba3616415aa78ed5695f22be565353d4f2ba55311295235359d53d7a5"
+  },
+  {
+    "name": "yesplaymusicosd-origin-electron-git",
+    "version": "0.4.5.r47.g90a57c3-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yesplaymusicosd",
+        "name": "yesplaymusicosd"
+      },
+      {
+        "entry": "yesplaymusic",
+        "name": "yesplaymusic"
+      },
+      {
+        "entry": "yesplaymusicosd-electron",
+        "name": "yesplaymusicosd-electron"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02bc5327aeee9bea936c334bc78b4de95baf1429122c50acf6ce377858c3e4e5"
+  },
+  {
+    "name": "backscrub-git",
+    "version": "v0.3.0.r63.g4f70bc1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "backscrub",
+        "name": "backscrub"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02e5f6d12e816271df302b0903f138eac4498454d19b386031a07995c67c15cb"
+  },
+  {
+    "name": "wasistlos-appimage",
+    "version": "1.7.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "wasistlos",
+        "name": "wasistlos"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "02f783da9d7f0355674cb01fca950d2eca13ee68a5e29b1bb9a5eab6fd8adcc0"
+  },
+  {
+    "name": "python-stt",
+    "version": "1.3.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-stt-bin",
+        "name": "python-stt-bin"
+      },
+      {
+        "entry": "stt-bin",
+        "name": "stt-bin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0301d809592ac93116b640f0b3b301526dc58e5d43701305fff471361b66a02d"
+  },
+  {
+    "name": "kappa-launcher-git",
+    "version": "r96.fdceb65-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kappa-launcher",
+        "name": "kappa-launcher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "030e2053db5ae43d224e9cf4003fb255448bda6c3eb54b6313b1173380ed6c68"
+  },
+  {
+    "name": "python-md2html",
+    "version": "1.3.0-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "md4c",
+        "name": "md4c"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03162b0e46e8fc282bd992d390859f0a91ee9d05c31d40fff53470f0ac042d84"
+  },
+  {
+    "name": "fuse-nullfs-git",
+    "version": "r15.0884f87-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fuse-nullfs",
+        "name": "fuse-nullfs"
+      },
+      {
+        "entry": "nul1fs",
+        "name": "nul1fs"
+      },
+      {
+        "entry": "nullfs",
+        "name": "nullfs"
+      },
+      {
+        "entry": "nulnfs",
+        "name": "nulnfs"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "031bf3b8410ce74dfd38a05a89df519679adbf738d61d6258e01840471330d09"
+  },
+  {
+    "name": "moe-nim",
+    "version": "0.3.0-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "moe",
+        "name": "moe"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03243d950afffc0a57f312f539fd1258f74281e7797e1b8034d36cf4233c9a4a"
+  },
+  {
+    "name": "x11-bell-gst-git",
+    "version": "r2.27459b6-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "x11-bell-gst",
+        "name": "x11-bell-gst"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0334b08f7aa8ed47e1668fc84cda80a59b0f000614f61e43edee229254dc5434"
+  },
+  {
+    "name": "martin-todo-git",
+    "version": "r13.7dce80e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "martin-todo",
+        "name": "martin-todo"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "033649fbd95ed1d8ef7bc1ea20fc3ef673dc7a7d52217bec346de0e1d91bd96b"
+  },
+  {
+    "name": "hpx-git",
+    "version": "20190614-7",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "hpx",
+        "name": "hpx"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "034baf98acface971c15d451b51d6c1d5f8a3598704a463a886ba3b524e71daf"
+  },
+  {
+    "name": "ip-info-git",
+    "version": "1.0-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ip-info-bin",
+        "name": "ip-info-bin"
+      }
+    ],
+    "absent": [
+      "ip-info-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "035917487424f268a029703beed26ba555fec8d21f62bd6cbb3c23eb28e3617b"
+  },
+  {
+    "name": "gnome-shell-extension-current-screen-only-on-window-switcher-git",
+    "version": "r29.1ff6484-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gnome-shell-extension-current-screen-only-on-window-switcher",
+        "name": "gnome-shell-extension-current-screen-only-on-window-switcher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "035b5ab6c051653a4f8f8ea4acbecb44d8693b783152f1256b8c75a7b2b12e37"
+  },
+  {
+    "name": "clash-flutter-git",
+    "version": "1.0.0-4",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "clash-flutter-git-bin",
+        "name": "clash-flutter-git-bin"
+      },
+      {
+        "entry": "clash-flutter-git-alpha",
+        "name": "clash-flutter-git-alpha"
+      },
+      {
+        "entry": "clash-flutter-git-alpha-bin",
+        "name": "clash-flutter-git-alpha-bin"
+      },
+      {
+        "entry": "clash-flutter-git-alpha-git",
+        "name": "clash-flutter-git-alpha-git"
+      },
+      {
+        "entry": "clash-flutter",
+        "name": "clash-flutter"
+      }
+    ],
+    "absent": [
+      "clash-flutter-git-bin",
+      "clash-flutter-git-alpha",
+      "clash-flutter-git-alpha-bin",
+      "clash-flutter-git-alpha-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0360875ca98baba0b8cb81c0d6d23ac9ba6da7f8ab7230d98a44b472036b858e"
+  },
+  {
+    "name": "redisfish-bin",
+    "version": "1.0.2-9",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "redisfish",
+        "name": "redisfish"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03648c76ea054b7e6931560227602ca44db404a13b8a20493b94d98f2a255edd"
+  },
+  {
+    "name": "pycompile",
+    "version": "0.2.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-compiler",
+        "name": "python-compiler"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03658358d4c6b16ae6df52cdf6846fdded0812d1ea73c116dd8a023600d63905"
+  },
+  {
+    "name": "pointdownload-git",
+    "version": "r190.6d9f0c7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "pointdownload",
+        "name": "pointdownload"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0380bd160c3587a9d5fa2dfb3e047dc38342e445353f5841c85b7c994b5c5636"
+  },
+  {
+    "name": "purple-xmpp-http-upload-git",
+    "version": "r11.94bbea0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "purple-xmpp-http-upload",
+        "name": "purple-xmpp-http-upload"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0394f791dffc7d516b3c349dff7d96816b0a0e44fbbd7fcb15cf791a2efd05cc"
+  },
+  {
+    "name": "tray-control-git",
+    "version": "1:r10.20221118.08a0ff9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tray-control",
+        "name": "tray-control"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03a2f1697b395eab37b8611104208b2d6d70ce64b0a2153800fbcf475af24bf7"
+  },
+  {
+    "name": "scmindent-git",
+    "version": "20190127-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lispindent",
+        "name": "lispindent"
+      },
+      {
+        "entry": "scmindent",
+        "name": "scmindent"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03ac50bccf925d1efbef73144ec4c659649632d8eebc021ab041394b18aad0ae"
+  },
+  {
+    "name": "vis-fzf-open-git",
+    "version": "r17.b1666a3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vis-fzf-open",
+        "name": "vis-fzf-open"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03b127dd3ea3079942723e0e0b8310710dcbb851dab07a8f43d6e9cf2294f24e"
+  },
+  {
+    "name": "lilypond-devel-docs",
+    "version": "2.25.7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lilypond-docs",
+        "name": "lilypond-docs"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03c1cfc5c847088ccf176816197b1aba7b8830098d44898f0e37c467484e368e"
+  },
+  {
+    "name": "calyxos-flasher-git",
+    "version": "r108.ff9a4de-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "calyxos-flasher",
+        "name": "calyxos-flasher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03e326e5b81013d68738b75869c0c58660dbf4406282bb16447290f4a2fad86b"
+  },
+  {
+    "name": "python-atomicwrites-homeassistant",
+    "version": "1.4.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-atomicwrites",
+        "name": "python-atomicwrites"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03e6faaf9bdfee0f06077d827da6c4ed801e8ab348d6ba2afc2f2abcfd6e91ff"
+  },
+  {
+    "name": "gnome-system-monitor-git",
+    "version": "3.36.0.r19.g96bceea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gnome-system-monitor",
+        "name": "gnome-system-monitor"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03f00d00a21daaff6f26b9a8bc13eee88845d61ce299c7e23bdb84268ae8edda"
+  },
+  {
+    "name": "aisleriot-git",
+    "version": "1:3.22.25.r27-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "aisleriot",
+        "name": "aisleriot"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03f59fea1672cd2d6cb4939375aa94323b75b5402c4957a0a76aaf8ee9aa446f"
+  },
+  {
+    "name": "verthash-miner",
+    "version": "0.7.2-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "verthash-miner-bin",
+        "name": "verthash-miner-bin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "03fbfc81677e73a9794b7a738591ca7674baae06e2f456ec9d461979d1850991"
+  },
+  {
+    "name": "afl-utils-git",
+    "version": "1.34a.272.b01a625-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "afl-utils",
+        "name": "afl-utils"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "040bb940c1d753b220cd922482e18b4d93844d09500384818ecf85a1e89583a9"
+  },
+  {
+    "name": "zabbix-nightly-server",
+    "version": "5.0.0beta2-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "zabbix-server",
+        "name": "zabbix-server"
+      },
+      {
+        "entry": "zabbix-agent",
+        "name": "zabbix-agent"
+      },
+      {
+        "entry": "zabbix-agent2",
+        "name": "zabbix-agent2"
+      },
+      {
+        "entry": "zabbix-proxy",
+        "name": "zabbix-proxy"
+      },
+      {
+        "entry": "zabbix-frontend-php",
+        "name": "zabbix-frontend-php"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "042ec4e738904a7eef7fd17b42759053e41b18061ab75c7b0a54b320d937724f"
+  },
+  {
+    "name": "make-fmv-patch-git",
+    "version": "r21.831ace4-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "make-fmv-patch",
+        "name": "make-fmv-patch"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "043cd2f1cc41d78c054acd91564349e60738ed33efc0b81b3853a29057399855"
+  },
+  {
+    "name": "ib-git",
+    "version": "0.1.r1.g905836f-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ib",
+        "name": "ib"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0450ed428c741265fb2cd4d4735e1d4abf15c5954231e1baaae47d05a8e1c3f1"
+  },
+  {
+    "name": "crmsh-git",
+    "version": "4.2.0.r102.geaa14889-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "crmsh",
+        "name": "crmsh"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04597cb26a051a9226e72d2024ca9b2e5ed9532f92b79ec55fbcab467942a294"
+  },
+  {
+    "name": "python-pyaudio-git",
+    "version": "v0.2.11.r2.gf749f21-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-pyaudio",
+        "name": "python-pyaudio"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0470e7e436578b87b5f25bbf5d70c77e3d1d374aca59a37ccd01fdc09390b9ac"
+  },
+  {
+    "name": "mse-mtg-new-levelers",
+    "version": "2.0.0-8",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "mse-mtg-phyrexian",
+        "name": "mse-mtg-phyrexian"
+      },
+      {
+        "entry": "magicseteditor-mtg-base",
+        "name": "magicseteditor-mtg-base"
+      }
+    ],
+    "absent": [
+      "mse-mtg-phyrexian",
+      "magicseteditor-mtg-base"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "047681238fd331b0c40e66a4c6aee891cfd7308ceaef18e85283a66b0c53376d"
+  },
+  {
+    "name": "sslsplit-git",
+    "version": "0.5.0.466.7677fe0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sslsplit",
+        "name": "sslsplit"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0498031c22187284319e80886f74ed5f7a4203dd838299999e465a4f170d9584"
+  },
+  {
+    "name": "ttf-adobe-source-fonts",
+    "version": "20230401200-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ttf-sourcesanspro",
+        "name": "ttf-sourcesanspro"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "049821b1c9755fb4151e0eae494c6906f9f75b1151ec8edaf3d0465ab334042b"
+  },
+  {
+    "name": "openprinting-ppds-pxlcolor-ricoh",
+    "version": "20161206-2",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ppd-ricoh",
+        "name": "ppd-ricoh"
+      }
+    ],
+    "absent": [
+      "ppd-ricoh"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "049931217ef9d3b14bd4ea72bda8d9110b7f774257cfec08901b88b652908c38"
+  },
+  {
+    "name": "fiedka-bin",
+    "version": "1.5.2-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fiedka",
+        "name": "fiedka"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04a34cffcd243a9463175343c7093531f4aefbdddb5158415de757d16737516c"
+  },
+  {
+    "name": "neovim-octo-git",
+    "version": "r480.7f21187-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-octo",
+        "name": "neovim-octo"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04d7dfe65a95a2ef6257b9a7e34f000152b44664edd3538a2244ed2a64334716"
+  },
+  {
+    "name": "sync_gateway-git",
+    "version": "2.7.3.r188.717fe5f3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sync_gateway",
+        "name": "sync_gateway"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04e2e7a3264d21b3b0dbe2f58482f51d2f8285a32c52047b4dede607d9a8392d"
+  },
+  {
+    "name": "uva-tool-git",
+    "version": "r48.ac7e52e-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "uva-tool",
+        "name": "uva-tool"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04e7d1a4513ac1c988005f5be055b5adeb67dc66f952413adddc33a3ab176fa3"
+  },
+  {
+    "name": "xchat-se",
+    "version": "1.2.21-4",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "xchat",
+        "name": "xchat"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04f4d8c86d1567d0645e19d1739dd781f3d5279e51c84420a3b1a7fe102864bd"
+  },
+  {
+    "name": "unittest-cpp-git",
+    "version": "v1.4.r210.g90357e2-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "unittestpp",
+        "name": "unittestpp"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "04f6d5bbb27b189cd4c2500a79f23c7a5269acc578679657b155b998cd271670"
+  },
+  {
+    "name": "python-gyb-git",
+    "version": "1.34.r0.g79f3da5-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "got-your-back",
+        "name": "got-your-back"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0502be6090fc4ccffe93293c20188bac0c8f5d047638d93c1605bc283e674f1f"
+  },
+  {
+    "name": "fp-build-git",
+    "version": "r5.c0560be-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fp-build",
+        "name": "fp-build"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0502d7aa6494b8411f5406b6f73e92adcd32362494c6773592689fa0d24e1059"
+  },
+  {
+    "name": "purpose-git",
+    "version": "r1238.ef7dace8-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "purpose",
+        "name": "purpose"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "053329a76c527ff7debc5c2538d3a9624b6f89d597c0f071df13d839611f56ea"
+  },
+  {
+    "name": "openorienteering-mapper-git",
+    "version": "20200411.3.r0.ge2ff8153-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "openorienteering-mapper",
+        "name": "openorienteering-mapper"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0533b2bd974a7ade7d71fdfd36deed6543645b09f3e9cb75f91136cf63717d1d"
+  },
+  {
+    "name": "ukpdate-git",
+    "version": "0.r116.7350200-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sbupdate",
+        "name": "sbupdate"
+      },
+      {
+        "entry": "ukpdate",
+        "name": "ukpdate"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "053c4b49ed410715b7d3152d1d47e1ff4a84fa7ef33aa9dda7c070014f4678ac"
+  },
+  {
+    "name": "scangearmp-mp550series",
+    "version": "1.40-11",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "scangearmp-mp550",
+        "name": "scangearmp-mp550"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "054ad5f3d74f7b5732ade4fcb9b425f8186d3786cca1be2d5ab18fea2eaa8fa8"
+  },
+  {
+    "name": "vimix-cursors-git",
+    "version": "2020.02.24.r3.gde8100f-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vimix-cursors",
+        "name": "vimix-cursors"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "054bf1c849adf1e712fe8b58f460969a8a520aeed50779ef3a59572d169096d2"
+  },
+  {
+    "name": "geocode-glib-git",
+    "version": "3.26.2+13+ge5905e1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "geocode-glib",
+        "name": "geocode-glib"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0553745603b9dc563574a72c053eb995573c0539d1f51177235ab272bce760cd"
+  },
+  {
+    "name": "kwin-effects-better-blur-dx-patched",
+    "version": "2.3.0-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "kwin-effects-better-blur-dx",
+        "name": "kwin-effects-better-blur-dx"
+      },
+      {
+        "entry": "kwin-effects-forceblur",
+        "name": "kwin-effects-forceblur"
+      }
+    ],
+    "absent": [
+      "kwin-effects-forceblur"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "056ed42c27e0a4a260fe138aba89d68d3c9186f7286abffeb775b333c872271c"
+  },
+  {
+    "name": "nautilus-data",
+    "version": "44.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "nautilus",
+        "name": "nautilus"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05822203760415cdc5e43b31f0cadffab46b72716936d83dee7390e467b751a2"
+  },
+  {
+    "name": "python-exhale-git",
+    "version": "0.3.8.dev.r0.c995925-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-exhale",
+        "name": "python-exhale"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "059368737dee04ada99a04f61b873513182c7c133feb69885b0ccf2940d418ab"
+  },
+  {
+    "name": "python-astropy-helpers31",
+    "version": "3.1.1-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-astropy-helpers",
+        "name": "python-astropy-helpers"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0595d7d43c89aca7daca9e280c2706e96e99762bfe0fc34a51217660b286311b"
+  },
+  {
+    "name": "killjoy-git",
+    "version": "0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "killjoy",
+        "name": "killjoy"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "059d1f620f33a6fa249d3979b98333c2c1276e67a8bc06c694caa29f44990f6c"
+  },
+  {
+    "name": "fsolauncher-bin",
+    "version": "1.12.1_prod.24-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fsolauncher",
+        "name": "fsolauncher"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05b9a1eb499cccf1cf00b8eafa63abb1659fdc20c44976478d44c60cee657cce"
+  },
+  {
+    "name": "gnuarmeclipse-qemu-git",
+    "version": "r50620.2c99a25f9e-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "gnuarmeclipse-qemu-bin",
+        "name": "gnuarmeclipse-qemu-bin"
+      }
+    ],
+    "absent": [
+      "gnuarmeclipse-qemu-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "05bb95cd4d13428ac25985c730a6d2d6007c5b57f8250c85d8f44d9b232501d7"
+  },
+  {
+    "name": "nedko-cu-git",
+    "version": "r17.1405d36-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "nedko-cu",
+        "name": "nedko-cu"
+      },
+      {
+        "entry": "cu",
+        "name": "cu"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05c68140be30685b94e001d2738fde770b11263af747e46e582c7112b935ce0f"
+  },
+  {
+    "name": "golang-github-linuxdeepin-go-dbus-factory-git",
+    "version": "2.0.2.r1.gbda82fd-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "golang-github-linuxdeepin-go-dbus-factory",
+        "name": "golang-github-linuxdeepin-go-dbus-factory"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05c9f234aa641f59e409f4e3129d773b8ae12b2697bc50aeabd73f6cf130af65"
+  },
+  {
+    "name": "lib32-glibc-git-native-pgo",
+    "version": "2.42.9000.r635.g9da0585852-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lib32-glibc",
+        "name": "lib32-glibc"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05d996aaeaee4d4a3a70d90e540dfc6112fe5e23c362c4fd1f6513d4359412fb"
+  },
+  {
+    "name": "markmywords-git",
+    "version": "0.1.3.4.g970b459-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "markmywords",
+        "name": "markmywords"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "05ee9bfdaf85b199a2060ff7954ebbc3d74dd24cf0597f17e29273712bfda3fb"
+  },
+  {
+    "name": "gadget-deadbeef-legacy-dhcp",
+    "version": "0.1-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "gadget-deadbeef",
+        "name": "gadget-deadbeef"
+      },
+      {
+        "entry": "gadget-deadbeef-dhcp",
+        "name": "gadget-deadbeef-dhcp"
+      }
+    ],
+    "absent": [
+      "gadget-deadbeef"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "06020575b687515a948b9b27ada8e1b3da33fdd03f5508cfb248401851436d49"
+  },
+  {
+    "name": "python-magic-git",
+    "version": "0.4.27.r22.g54d86fd-3",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "python-magic",
+        "name": "python-magic"
+      },
+      {
+        "entry": "python-file-magic",
+        "name": "python-file-magic"
+      }
+    ],
+    "absent": [
+      "python-file-magic"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0602aadc8ec85e8ede1e8713d887e408bf70538e1e0b53c26d5458d2d800def6"
+  },
+  {
+    "name": "yorick-soy-git",
+    "version": "20201115-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yorick-soy",
+        "name": "yorick-soy"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0611b7d914a8d88cd740cce22dbf40a53e63d98b24718263b8e09bc378e0790a"
+  },
+  {
+    "name": "not-perf-git",
+    "version": "0.1.0.310-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "not-perf",
+        "name": "not-perf"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "061b4eb2768775d34459075130a5a6f8f6e876c511919800cd00be586fa713ae"
+  },
+  {
+    "name": "fabric-git",
+    "version": "r2173.ef2e985d-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fabric-ai",
+        "name": "fabric-ai"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "062a076b675d60265e6e53e00fe319985783c44e7aff19860673442fc9ca8236"
+  },
+  {
+    "name": "python-minerva-amaranth0.4",
+    "version": "r128.5bac31a-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-minerva",
+        "name": "python-minerva"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "062efe5d4b1d5f6e16bc193fb81d841cf455f925611d04e8c8eaff4e752c9622"
+  },
+  {
+    "name": "docopt.cpp-static-git",
+    "version": "0.6.3.r5.g400e6dd-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "docopt",
+        "name": "docopt"
+      },
+      {
+        "entry": "docopt.cpp",
+        "name": "docopt.cpp"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "064008f190370a78f9475b4a610451a38321fe849d7f7d5620a38217f3f8326c"
+  },
+  {
+    "name": "fcitx5-chewing-git",
+    "version": "5.0.2.r10.gb2d3dae-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "fcitx5-chewing",
+        "name": "fcitx5-chewing"
+      },
+      {
+        "entry": "fcitx-chewing",
+        "name": "fcitx-chewing"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06493b30636e46bcd7497e4e6e9180619305c05b129c8b99e451b4e6ade9d93d"
+  },
+  {
+    "name": "stt",
+    "version": "1.3.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-stt-bin",
+        "name": "python-stt-bin"
+      },
+      {
+        "entry": "stt-bin",
+        "name": "stt-bin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "066069e47bae1dc259ade06bfc8a6ba4d3d9bc10e3c2e6562fc889b3163de239"
+  },
+  {
+    "name": "emacs-evil-collection-git",
+    "version": "r1017.2849c80-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "emacs-evil-collection",
+        "name": "emacs-evil-collection"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06611f3f16c7a8c8e637eaf745130457decfbc34f71a24844fe01d6983021860"
+  },
+  {
+    "name": "arianna-git",
+    "version": "1:24.01.90.r54.ge0e9259-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "arianna",
+        "name": "arianna"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "067e05b2ac4660759a8b1cd1125fa82326fa3470a597328145fc5ff10df16c1e"
+  },
+  {
+    "name": "android-riscv64-freetype2-bootstrap",
+    "version": "2.14.3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "android-riscv64-freetype2",
+        "name": "android-riscv64-freetype2"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "067f51db63c2493232f64045268eca12f9306b2851d15da8c304bbdcf84ff1cc"
+  },
+  {
+    "name": "jellyamp-appimage",
+    "version": "1.1.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "jellyamp",
+        "name": "jellyamp"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0685f79d385ae1643b195499fb7e0873c6fe90caa4eb01c215b95ba5c5386dd3"
+  },
+  {
+    "name": "xf86-video-rendition",
+    "version": "4.2.7-1",
+    "class": "U",
+    "supported": [
+      {
+        "entry": "xorg-server<1.19",
+        "name": "xorg-server"
+      }
+    ],
+    "absent": [],
+    "unsupported": 2,
+    "sens_F": false,
+    "hash": "06900794426496547b8ffb9bda99d2205010d88ac2d914b46fab6edb2ab50343"
+  },
+  {
+    "name": "neovim-zenbones-extras-git",
+    "version": "0.11.r12.g2a1191d-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-zenbones-extras",
+        "name": "neovim-zenbones-extras"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0690df7355bf63575bf08ccce033fafb60087ed840a9b6089691f393d45378a9"
+  },
+  {
+    "name": "jackal",
+    "version": "0.64.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "jackal-git",
+        "name": "jackal-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0693db5c1d797479007f0c9ff3fa7c29936350a87fba6078d3161dfe24cb893e"
+  },
+  {
+    "name": "uplexa-bin",
+    "version": "0.2.1.0-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "uplexa",
+        "name": "uplexa"
+      },
+      {
+        "entry": "uplexad",
+        "name": "uplexad"
+      },
+      {
+        "entry": "uplexa-blockchain-export",
+        "name": "uplexa-blockchain-export"
+      },
+      {
+        "entry": "uplexa-blockchain-import",
+        "name": "uplexa-blockchain-import"
+      },
+      {
+        "entry": "uplexa-utils-deserialize",
+        "name": "uplexa-utils-deserialize"
+      },
+      {
+        "entry": "uplexa-wallet-cli",
+        "name": "uplexa-wallet-cli"
+      },
+      {
+        "entry": "uplexa-wallet-rpc",
+        "name": "uplexa-wallet-rpc"
+      }
+    ],
+    "absent": [
+      "uplexa"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0699a3399563153c53d72423530bf6405b1c5b3c39c5f9de7badd75751b77c23"
+  },
+  {
+    "name": "python-elasticsearch-dsl7",
+    "version": "7.4.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-elasticsearch-dsl",
+        "name": "python-elasticsearch-dsl"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06a5dc97f800c8f9fd6d089279d69887ce726586786863c57a3672bb450a8ebe"
+  },
+  {
+    "name": "python-n2-git",
+    "version": "0.1.7.r27.g20b02de-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-n2",
+        "name": "python-n2"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06b1efcb76b0e43cd6e1eb406e837c5714933ce63260b23806e066a33e16f886"
+  },
+  {
+    "name": "navicat18-premium-en",
+    "version": "18.0.1-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "navicat-premium",
+        "name": "navicat-premium"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06bdb52bebe012060c44fc548a4fc278020737eb4055838a90bfbaaaebdac2ce"
+  },
+  {
+    "name": "gtk-3-fortran-git",
+    "version": "r536.6173c1f-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gtk-3-fortran",
+        "name": "gtk-3-fortran"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06bf0050e03787c704c93075e3785a25cd6dde45e06dbafcf03e41649ee106dd"
+  },
+  {
+    "name": "python-sphinx-confluence-git",
+    "version": "v0.0.3.10.g8c44bc9-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sphinx-confluence",
+        "name": "sphinx-confluence"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06dd2ded71c78d8956ea44147250b7a33303ac381f7e7a1099dd6486282f6e34"
+  },
+  {
+    "name": "msga",
+    "version": "40-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "msga-git",
+        "name": "msga-git"
+      },
+      {
+        "entry": "msga-bin",
+        "name": "msga-bin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06ddda138c016158cc25727a09fca7a9ca24fdb4360fff90a282e50adc2cceea"
+  },
+  {
+    "name": "randrctl-git",
+    "version": "1.8.0.r1.ad847b3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "randrctl",
+        "name": "randrctl"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06e0c9998fd63949059b16020c9ac922b6d76464f8d115b1fc90fcb7e877d99c"
+  },
+  {
+    "name": "mini-ndn-git",
+    "version": "v0.5.0.r2.gea2d5d6-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mini-ndn",
+        "name": "mini-ndn"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06e7de1c93f4738c093e2aa2a5079e9a34110b1c3b41591e34155a814fdd2257"
+  },
+  {
+    "name": "jackal-git",
+    "version": "v0.4.7_0_g5e1122201616-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "jackal",
+        "name": "jackal"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "06ea03055206ac209de59e19fd9c61f350691a07e40ff15cef200e4ef3725d3d"
+  },
+  {
+    "name": "gnome-robots-git",
+    "version": "3.37.2+2+g40c285d-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gnome-robots",
+        "name": "gnome-robots"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0711e38dc59e2c04efa9d4b5fffbbb1f25effa715a143df540c794b1dddbc4bb"
+  },
+  {
+    "name": "ogre-pagedgeometry-bin",
+    "version": "1.2.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ogre-pagedgeometry-git",
+        "name": "ogre-pagedgeometry-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "071774108ddb90de58faf5e54e83165b63e9982889b7aa69f5c8331a1930579e"
+  },
+  {
+    "name": "vim-dart-plugin-git",
+    "version": "0.1.0.r42.g940adde-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vim-dart-plugin",
+        "name": "vim-dart-plugin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "071cb874dac12f8c0f3c5fde621313e264c78c3f4dfb4bfb109ceda158e4726e"
+  },
+  {
+    "name": "python-bertini_real-git",
+    "version": "1.7.1.r115.6bd1ddf-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-bertini_real",
+        "name": "python-bertini_real"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "072629d4d2a470792bf090c4958c46640ce43daa0dcdd6919d95d07acb544a4e"
+  },
+  {
+    "name": "tesseract-data-slk_frak-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-slk_frak",
+        "name": "tesseract-data-slk_frak"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "073cfdcca62cedc1757bd9f7bbef421af640938dff6db2928727fcec53636a0a"
+  },
+  {
+    "name": "epic5-git",
+    "version": "2.0.1.r57.g495cd72-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "epic5",
+        "name": "epic5"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "078fe42727bdf47e041a2bb2934b63054820466a4a636f892cb113ac1bdc5078"
+  },
+  {
+    "name": "charmtimetracker-git",
+    "version": "1.12.0.r027.g4f8377a-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "charmtimetracker",
+        "name": "charmtimetracker"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "07a17385845b8fd17318d6b48ec90a10ed16e500332ede04d8d930529918c56b"
+  },
+  {
+    "name": "solar-git",
+    "version": "20190721-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "solar",
+        "name": "solar"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "07bfce8224c30b0b685a034959cb2b962e175035ede54404976277aa5aedf85c"
+  },
+  {
+    "name": "tesseract-data-hat-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-hat",
+        "name": "tesseract-data-hat"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "07cf762d298e65b4aa2b4084b0d5f66d7a28f11c976108336b516dce7f167df7"
+  },
+  {
+    "name": "prometheus-xmpp-webhook-git",
+    "version": "0.2_5_g8346a2202805-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "prometheus-xmpp-webhook",
+        "name": "prometheus-xmpp-webhook"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "07f4c290578e65a241cd02fede2a63fb508a797a7805701a11a0b5fe0344c80b"
+  },
+  {
+    "name": "powerpc64-linux-gnu-gcc-stage2",
+    "version": "15.1.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "powerpc64-linux-gnu-gcc-stage1",
+        "name": "powerpc64-linux-gnu-gcc-stage1"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "080bb2788c8170689a20a4ea5f369258db01f91f52a6f1b178e4590a825188d0"
+  },
+  {
+    "name": "outfieldr-git",
+    "version": "1.1.1.r3.gfb5ee22-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "outfieldr",
+        "name": "outfieldr"
+      },
+      {
+        "entry": "tldr",
+        "name": "tldr"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "081af172d442ccdccb2beb0bee5989203fa7e766e0b3c1bc7b24096fc4b2dac7"
+  },
+  {
+    "name": "manssh-git",
+    "version": "0.5.3.r1.ga7b987e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "manssh",
+        "name": "manssh"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "082171622f2d34e26284ef83594e17df932e2fc1b1d29c7590c3c5731831c05e"
+  },
+  {
+    "name": "go-tools-git",
+    "version": "v0.0.0_20200107181558_a222fb47e2f1-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "go-tools",
+        "name": "go-tools"
+      },
+      {
+        "entry": "go-tools-complete-git",
+        "name": "go-tools-complete-git"
+      },
+      {
+        "entry": "go-imports-git",
+        "name": "go-imports-git"
+      }
+    ],
+    "absent": [
+      "go-tools-complete-git",
+      "go-imports-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "082175bd7be6596b06f6efcbd4eb9315d3a9ee40e0b8b5b525877aaa90dfc59c"
+  },
+  {
+    "name": "wallet-tracker-git",
+    "version": "2.0.4.r2.g3a71f08-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "wallet-tracker",
+        "name": "wallet-tracker"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0828f016243dbc485df6ed0a40f6173462f028a357267bb1107ebc925d3dcb3d"
+  },
+  {
+    "name": "libdom-git",
+    "version": "0.4.1.r18.gade633d-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "libdom",
+        "name": "libdom"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "082f2bc0141ade379c91f335b90cce4d6ae6dda9259462c0c475c18153b243d4"
+  },
+  {
+    "name": "neovim-neoscroll-git",
+    "version": "r108.cd42787-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-neoscroll",
+        "name": "neovim-neoscroll"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08318ed6b6c996cf1055867f17f177b7353256f0765d5a2909a0429902756754"
+  },
+  {
+    "name": "gnome-shell-extension-cronomix-git",
+    "version": "r728.83e9089-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gnome-shell-extension-cronomix",
+        "name": "gnome-shell-extension-cronomix"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08584bcb8ea294f8e52419e9e833bda4677d8151bfc88dc95d918518dad98303"
+  },
+  {
+    "name": "onos-git",
+    "version": "2.4.0.SNAPSHOT.r14753.f86cfc9b3cf-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "onos",
+        "name": "onos"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08585e35093511826793a498075a56af37d28242794f1ab75e55cbe5fde99788"
+  },
+  {
+    "name": "tesseract-data-uzb-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-uzb",
+        "name": "tesseract-data-uzb"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08666f9fc0e899e160e1bce8ddd61f130b6bbf673a72a47948757280202f37fe"
+  },
+  {
+    "name": "sfm-git",
+    "version": "r94.e8a78ff-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sfm",
+        "name": "sfm"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0873081b640c50ab9d15272d4d8f08c364dd00f74f32e10d90bb4f994f90e1a8"
+  },
+  {
+    "name": "epaste-git",
+    "version": "v1.0.2.r13.4f453c8-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "epaste",
+        "name": "epaste"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08a8adea30246dad6f32c144ed1237035463132f6df11cb801d923051bdaf580"
+  },
+  {
+    "name": "tesseract-data-gle-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-gle",
+        "name": "tesseract-data-gle"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08b68c127842207be9080d8fa419a9000d8e3d09333ff85181e677a4e5f7df74"
+  },
+  {
+    "name": "python-jenkinsapi-git",
+    "version": "0.3.11.r30.g4494278-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-jenkinsapi",
+        "name": "python-jenkinsapi"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08bef565e0fecc8346be69e7fc679b40e5adb18d730baf51e9e9564f1a37d9e6"
+  },
+  {
+    "name": "zentile-bin",
+    "version": "0.1.1-2",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "bin32-zentile",
+        "name": "bin32-zentile"
+      },
+      {
+        "entry": "zentile-git",
+        "name": "zentile-git"
+      }
+    ],
+    "absent": [
+      "bin32-zentile"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "08c77486cc22d636d86ac3ff0f9c341c71fcea0b86ef55c1338c3f2654d1f5f7"
+  },
+  {
+    "name": "lundukecity-git",
+    "version": "r1.b5272fb-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lundukecity",
+        "name": "lundukecity"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08ce7e34f491181085264b15f44512a9a94a8c6b5af6439a9d40ff69118c7026"
+  },
+  {
+    "name": "hmmer3-2",
+    "version": "3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "hmmer",
+        "name": "hmmer"
+      },
+      {
+        "entry": "hmmer2",
+        "name": "hmmer2"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08dac68eb17c9f82ff04cd4ed9de0d5a65fe5d91fdc63be608a21b74ca0cfb91"
+  },
+  {
+    "name": "tamsyn-font-otb",
+    "version": "1.11-7",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tamsyn-font",
+        "name": "tamsyn-font"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08e777791b2fe4390511b16b426c268657f1148f79918ef5206c46affe3e3a9c"
+  },
+  {
+    "name": "xde-ctools-git",
+    "version": "1.15.r1.g301c9dd-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "xde-ctools",
+        "name": "xde-ctools"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08ef671efc83196e06a0bef3844733ce4c8784fd64027d61f5d2a784f2d8a935"
+  },
+  {
+    "name": "vim-limelight-git",
+    "version": "r32.4412a84-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vim-limelight",
+        "name": "vim-limelight"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "08f9ac68021bbcd46041265afd1511989228c996c33bb26ad98ec38a5f181af1"
+  },
+  {
+    "name": "jenv-git",
+    "version": "0.5.4.r2.9bbc5eb-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "jenv",
+        "name": "jenv"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09135ea593ed86c40409d60d7c2586d222b38129b81c3ffd7e9aa9cd0cff8600"
+  },
+  {
+    "name": "bech32-cli-bin",
+    "version": "1.1.2-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "bech32-cli",
+        "name": "bech32-cli"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0918a115dad545f840df259ee1c71ddd59de5210db5c4615de4ed9d0b145e9f6"
+  },
+  {
+    "name": "python-akshare-git",
+    "version": "1.4.50.r45.g27d1bdea-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-akshare",
+        "name": "python-akshare"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "092c0d89ea487a11f74b67c1c776f3c161d60b7c77953a69b641fb091fedc8fe"
+  },
+  {
+    "name": "ioport-git",
+    "version": "r4.af4b1b5-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ioport",
+        "name": "ioport"
+      }
+    ],
+    "absent": [
+      "ioport"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "094d46c871d00ddc2f506f04c312e7f54729673ca9eac4ade96abd22879d3459"
+  },
+  {
+    "name": "windows7-icon-theme",
+    "version": "1.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "windows7-icon-theme-git",
+        "name": "windows7-icon-theme-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "096382beabff896b19258742ea9be7e91190759362dac72bab78cb14f59acaaa"
+  },
+  {
+    "name": "mkgmap-splitter-svn",
+    "version": "653-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "mkgmap-splitter",
+        "name": "mkgmap-splitter"
+      }
+    ],
+    "absent": [
+      "mkgmap-splitter"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0974bf315e07cd8ad112c3b6c9a513933895fbb62724eb4e9d0eea9f66e236e8"
+  },
+  {
+    "name": "epic4-git",
+    "version": "2.10.6.r972.a2b9f18-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "epic4",
+        "name": "epic4"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "097d350f0c5dcc535c0ddf1ff6cc2f3637010dba1591277fe04f45a2c219249e"
+  },
+  {
+    "name": "neovim-colorbuddy-git",
+    "version": "r55.87c80e3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-colorbuddy",
+        "name": "neovim-colorbuddy"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0984ade3d3ff89e7bc4fc46cc1a64c696533577e77082dd4beec216dc02c82d1"
+  },
+  {
+    "name": "tetris-rs",
+    "version": "0.1.4-6",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tetris",
+        "name": "tetris"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0992f2657bcb66ebc843435527b0496066ee0dbcb9260bc063b0884cbcde969b"
+  },
+  {
+    "name": "amule-remote-tools",
+    "version": "1:2.3.3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "amule",
+        "name": "amule"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0993d9d15b760cb314be8553d11c4f563984bf8e098664bd8c6a5fa4a2e80d83"
+  },
+  {
+    "name": "liquidprompt-git",
+    "version": "v_1.9.r6.gdbe3c15-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "liquidprompt",
+        "name": "liquidprompt"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09a9c14aeb048ec9f9658822807960d15243323fb23512e4f79dca0dbedc425b"
+  },
+  {
+    "name": "migasfree-play-bin",
+    "version": "5.5.0-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "migasfree-play",
+        "name": "migasfree-play"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09ab6dc976da8b8959bb99fa734af2b7bb8bfe8cfcb34171f774ab4e47d97629"
+  },
+  {
+    "name": "mt7601u-dkms-git",
+    "version": "latest-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "mt7601u",
+        "name": "mt7601u"
+      },
+      {
+        "entry": "mt7601u-ap-dkms",
+        "name": "mt7601u-ap-dkms"
+      },
+      {
+        "entry": "mt7601u-firmware",
+        "name": "mt7601u-firmware"
+      }
+    ],
+    "absent": [
+      "mt7601u",
+      "mt7601u-ap-dkms",
+      "mt7601u-firmware"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "09c80fa50ef5d542a83770944271bf794cd5bb70c5573374e5856a1d47c49056"
+  },
+  {
+    "name": "seqtk-git",
+    "version": "1.2.r102.32e7903-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "seqtk",
+        "name": "seqtk"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09cac1fbf8cfe17cb2fd9a08b393a3f77f8c3e12c8ebf0a1733916f3b37aca04"
+  },
+  {
+    "name": "gnome-shell-extension-drop-down-terminal-x",
+    "version": "1.6.0-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "gnome-shell-extension-drop-down-terminal",
+        "name": "gnome-shell-extension-drop-down-terminal"
+      },
+      {
+        "entry": "gnome-shell-extension-drop-down-terminal-git",
+        "name": "gnome-shell-extension-drop-down-terminal-git"
+      },
+      {
+        "entry": "gnome-shell-extension-drop-down-terminal-x-git",
+        "name": "gnome-shell-extension-drop-down-terminal-x-git"
+      }
+    ],
+    "absent": [
+      "gnome-shell-extension-drop-down-terminal",
+      "gnome-shell-extension-drop-down-terminal-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "09d11ff2ed41d043f794da4cc93e8e6d0c183081fac32809d0c3dad9d1c2faea"
+  },
+  {
+    "name": "python-realcugan-ncnn-vulkan-git",
+    "version": "1.0.2.r3.gf2a4301-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-realcugan-ncnn-vulkan",
+        "name": "python-realcugan-ncnn-vulkan"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09d72f4ec84dcdea6d61ded39da84719da57571ccc73316baf3a62004193441b"
+  },
+  {
+    "name": "saberlight-git",
+    "version": "r32.468193f-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "saberlight",
+        "name": "saberlight"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "09fe471f73c4b3f6437450469370b66b11282dc73b5deb2864b2944f56bc7f63"
+  },
+  {
+    "name": "cnijfilter-mp620",
+    "version": "3.00-4",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ppd-mp620-630",
+        "name": "ppd-mp620-630"
+      },
+      {
+        "entry": "cnijfilter-common",
+        "name": "cnijfilter-common"
+      }
+    ],
+    "absent": [
+      "ppd-mp620-630"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0a048c8f69a6e79cdf104321b6ccbf028d528d3e213730921007eebe2ad2ea1c"
+  },
+  {
+    "name": "nanomq-msquic-git",
+    "version": "0.23.5.r3.gf6e8cde4-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "msquic",
+        "name": "msquic"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a04f43fcf1220b0805e037a302bfb1b9b96cf5285d0977ae12520858db8e14d"
+  },
+  {
+    "name": "lightdm-webkit2-theme-alter-nosplash",
+    "version": "3.0-4",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lightdm-webkit2-theme-alter",
+        "name": "lightdm-webkit2-theme-alter"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a0621791fa58c9de77eeceb72bdb3ff623286834e4cd4c6c80eaaa566e3b13e"
+  },
+  {
+    "name": "mole-git",
+    "version": "2.0.0.r10.geaee4e5-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mole",
+        "name": "mole"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a1d1dedfeeb57c11748c79563e4a9106e5b67aa13edd86747180bee7b94625f"
+  },
+  {
+    "name": "graph-gtk-git",
+    "version": "0.1.60.4e721bb-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "graph-gtk",
+        "name": "graph-gtk"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a30becbd00d34bffcc4c0788bc324b89ff40e54b2905e6588e9739d84fc5343"
+  },
+  {
+    "name": "bunsen-utilities-git",
+    "version": "r741.28dd596-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "bunsen-utilities",
+        "name": "bunsen-utilities"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a3edb233bdaa448bf1e2eeac17ec69ee1a461ccc51be3c104cc1e5e799b8a38"
+  },
+  {
+    "name": "python-resolvelib-git",
+    "version": "0.8.1.r16.ga5ae681-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-resolvelib",
+        "name": "python-resolvelib"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a3fe84b813944592f5545de4d9a105992fd2059e14ec38f97c2be97ae728728"
+  },
+  {
+    "name": "lx-music-desktop-electron-git",
+    "version": "2.11.0.c1e7faa7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lx-music-desktop",
+        "name": "lx-music-desktop"
+      },
+      {
+        "entry": "lx-music-desktop-electron",
+        "name": "lx-music-desktop-electron"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a475816bb1dbdbdca04c5d6d69efee2ee5ec206d805947b74505c794f1466ee"
+  },
+  {
+    "name": "palette-git",
+    "version": "2.0.2.r3.g3a145d1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "palette",
+        "name": "palette"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a49be5598722c0928350f0ee7c1d831dc9cfc49bf9da0cb72ffdc428ad2f116"
+  },
+  {
+    "name": "m17n-cu-git",
+    "version": "r31.39dd115-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "m17n-cu",
+        "name": "m17n-cu"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a61b3ff3a41b0763783f34bf2ff058f3e5aabfd52aa0b5a515f3c872751dac6"
+  },
+  {
+    "name": "vpkg-bin",
+    "version": "0.7.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vpkg",
+        "name": "vpkg"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a7ad1ee173439ce2118e1518c0430a86166480e1f12fcdf40a33bd9f8ab00e4"
+  },
+  {
+    "name": "protocol-git",
+    "version": "r16.4e8326e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "protocol",
+        "name": "protocol"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0a8d7f60c31821a40934eddc2a8575ea6a7a152eaec5526276815cc2a6e25389"
+  },
+  {
+    "name": "python-urwidtrees-git",
+    "version": "1.0.2.r35.9142c59-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-urwidtrees",
+        "name": "python-urwidtrees"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0aa4d26bd84ffc9ed37a254e9ff1bed4c605d68e39ede686a861f1a2eb989afb"
+  },
+  {
+    "name": "ir-lv2-git",
+    "version": "1.3.2.r20.a523bba-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ir.lv2",
+        "name": "ir.lv2"
+      },
+      {
+        "entry": "ir-lv2",
+        "name": "ir-lv2"
+      },
+      {
+        "entry": "lv2-ir",
+        "name": "lv2-ir"
+      },
+      {
+        "entry": "lv2-ir-git",
+        "name": "lv2-ir-git"
+      }
+    ],
+    "absent": [
+      "lv2-ir"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0aae3a486b44c761dcd1209a1da6724107dfcd8bbb021514b2e8be4430ba444f"
+  },
+  {
+    "name": "python-auditwheel-bin",
+    "version": "6.3.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-auditwheel",
+        "name": "python-auditwheel"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0ad2a38e4898caeb06e9ddf00192906ef20aa873fa92473bab6c1ae7e6390585"
+  },
+  {
+    "name": "kactivities-stats5",
+    "version": "5.116.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kactivities-stats<5.111",
+        "name": "kactivities-stats"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0ad7a8373764a7b97475d2ea424f600117ac6db6a102f84bebf4afafd99c8400"
+  },
+  {
+    "name": "neovim-pears-git",
+    "version": "r53.a0a5697-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-pears",
+        "name": "neovim-pears"
+      },
+      {
+        "entry": "vim-auto-pairs",
+        "name": "vim-auto-pairs"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0ade5f608e6563d63d073bfbce4d3950088e02e45875f17f2d5c566053eb3a4e"
+  },
+  {
+    "name": "qemu-scratchbox2-user",
+    "version": "7.0.0-10",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "qemu-user",
+        "name": "qemu-user"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0ae9d9f2928da36c56fdf0df79c059d232c9561f785cb4132575eb7b9c813769"
+  },
+  {
+    "name": "kde2-kdegames-git",
+    "version": "2.2.2.r5.0bc86e0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kde2-kdegames",
+        "name": "kde2-kdegames"
+      },
+      {
+        "entry": "kcolorchooser",
+        "name": "kcolorchooser"
+      },
+      {
+        "entry": "kruler",
+        "name": "kruler"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0aeeb0212b82f035fff11b225c628d821307609ee2649d9c964fe79bfdc95f33"
+  },
+  {
+    "name": "ccti",
+    "version": "0.1.9-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ccti-bin",
+        "name": "ccti-bin"
+      }
+    ],
+    "absent": [
+      "ccti-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0af7f0bcf68cde52e37f0494c64cdba1867242d24ed634882be13f7eaad6ab1e"
+  },
+  {
+    "name": "simple-diary-gtk",
+    "version": "0.4.1-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "simple-diary-gtk-git",
+        "name": "simple-diary-gtk-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0affafaed6399fefaedd11511ad426054bec57e5bca6478ade2efd2a413abbb8"
+  },
+  {
+    "name": "ardor-system",
+    "version": "2.2.5-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ardor",
+        "name": "ardor"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b0354907ade6f8b4bdfaa4be08783beab7c035c6f3008944b196b46590181d5"
+  },
+  {
+    "name": "mtail-bin",
+    "version": "3.0.8-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mtail",
+        "name": "mtail"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b2776684df42fde11be8ba3f034b4d46e422c2145d3d4b1166a6fc3394d13c5"
+  },
+  {
+    "name": "hackgregator-git",
+    "version": "0.4.0.r0.ge78c2ac-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "hackgregator",
+        "name": "hackgregator"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b363775210eb0d8d995140be03f6380d37e4a249574fae33cd716591d720cad"
+  },
+  {
+    "name": "lib32-sdl-openglhq",
+    "version": "1.2.15-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lib32-sdl",
+        "name": "lib32-sdl"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b39b0d3c217088434c40b2795f63c170ed5d6c8c81a5a35846f2060b6860d4d"
+  },
+  {
+    "name": "tal-reverb3-vst3-bin",
+    "version": "2.3.0-6",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "tal-reverb3-bin",
+        "name": "tal-reverb3-bin"
+      }
+    ],
+    "absent": [
+      "tal-reverb3-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0b45ffbe1a30cb6e77ad218802415a07970657c449cbbb6cec4fd4eafeb74a36"
+  },
+  {
+    "name": "python-cytoolz-git",
+    "version": "0.7.4dev.r172.c9f6b06-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-cytoolz",
+        "name": "python-cytoolz"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b46d89f8002296144bf7fc2f1eeced353a70a9d2031b6137513237f2c3b4d4f"
+  },
+  {
+    "name": "lxterminal-gtk2",
+    "version": "0.4.1-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "lxterminal-gtk3",
+        "name": "lxterminal-gtk3"
+      },
+      {
+        "entry": "lxterminal",
+        "name": "lxterminal"
+      },
+      {
+        "entry": "lxterminal-git",
+        "name": "lxterminal-git"
+      }
+    ],
+    "absent": [
+      "lxterminal-gtk3"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0b481b94e5e0958ba5341a25f8e57ce8c9e03a17c67f91b0ad43da22b59f41dc"
+  },
+  {
+    "name": "python-qh3-git",
+    "version": "2.1.0.r0.g85f4b68-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-qh3",
+        "name": "python-qh3"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b4e567d6f4c92ae27567bdb4730ad1859939b674f7b6be76a8e464f35b79515"
+  },
+  {
+    "name": "ofxstatement-sparkasse-de-git",
+    "version": "r10.8f93b9f-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ofxstatement-sparkasse-de",
+        "name": "ofxstatement-sparkasse-de"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b6b5232aebc052339dfa2ae6210e462a2d09cfd305f9a8435f2c540c9a6702d"
+  },
+  {
+    "name": "tesseract-data-guj-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-guj",
+        "name": "tesseract-data-guj"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0b83385fef271a0534bfc727e9d1c54ca90f193bf3e8473bc7ea6bce9d65b4fb"
+  },
+  {
+    "name": "toggldesktop-git",
+    "version": "7.5.473.r0.g322fb942e-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "toggldesktop",
+        "name": "toggldesktop"
+      },
+      {
+        "entry": "toggldesktop-bin",
+        "name": "toggldesktop-bin"
+      },
+      {
+        "entry": "toggl-bin",
+        "name": "toggl-bin"
+      }
+    ],
+    "absent": [
+      "toggldesktop-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0b8884bb6c9d58c1b861b9fc089d2493f01d96217061672da1df803106973552"
+  },
+  {
+    "name": "cursor-appimage",
+    "version": "3.30.8-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "cursor-bin",
+        "name": "cursor-bin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0ba97012589bcdfbd6d40fc5cb36f25e435bf3aaa2240c078762ceaab7735561"
+  },
+  {
+    "name": "shellex-git",
+    "version": "0.1.r34.g3ca70d9-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "shellex",
+        "name": "shellex"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bb1a11b3c1156cb3a32a61f8c19a6e0c370e9201f4862571d3f01c68dc18cfd"
+  },
+  {
+    "name": "neovim-neogit-git",
+    "version": "r922.gde227f7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-neogit",
+        "name": "neovim-neogit"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bba4391787b682c950638d0ad4b2f900252f4854fe3d5a3758c5fc8543d62c4"
+  },
+  {
+    "name": "neovim-code-minimap-git",
+    "version": "r146.45a8eab-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "neovim-code-minimap",
+        "name": "neovim-code-minimap"
+      },
+      {
+        "entry": "vim-minimap",
+        "name": "vim-minimap"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bd3cf9c8c19dce169fccecf2a03bf80ebaca9e6142b68cd1f51806fbb44593d"
+  },
+  {
+    "name": "github-subdomains-git",
+    "version": "42.a779fc2-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "github-subdomains",
+        "name": "github-subdomains"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0be197473ae1a44a92126c4f5748bc2c3aa39f71131d25e939b10421d1c4a294"
+  },
+  {
+    "name": "yggdrasil-git",
+    "version": "0.5.1.r1.g7f9d4f3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yggdrasil",
+        "name": "yggdrasil"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0becea353149ba39918f93951906a6312d6d6708ab410bf924e316283a047e1c"
+  },
+  {
+    "name": "mmg-git",
+    "version": "1:5.7.0.2.ge04216d1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mmg3d",
+        "name": "mmg3d"
+      },
+      {
+        "entry": "mmg",
+        "name": "mmg"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bed40e53e78d848eab746aeb3c4a2a3d540a76b640f4e5968927af488272fc7"
+  },
+  {
+    "name": "miopen-opencl",
+    "version": "5.3.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "miopen",
+        "name": "miopen"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bef1e32b1ae68b0d34be4d84fa7458c578349c15fe488ed5dcf8da560de4475"
+  },
+  {
+    "name": "vim-switch-git",
+    "version": "0.3.0.r128.g900c5d3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vim-switch",
+        "name": "vim-switch"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0bf467507a3e32ea0857b43004d5efc201b8bc877a6d209e8315387f2c1733bc"
+  },
+  {
+    "name": "ttf-smiley-sans-git",
+    "version": "1.1.1.r0.gb02c006-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ttf-smiley-sans",
+        "name": "ttf-smiley-sans"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c0a642a05055e407288da30cc1900ec189cafd6f603740b9f39ffadaf574de2"
+  },
+  {
+    "name": "manifold-cli-bin",
+    "version": "0.15.1-2",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "manifold-cli",
+        "name": "manifold-cli"
+      }
+    ],
+    "absent": [
+      "manifold-cli"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0c141083fccad9e09a37a4835ea7a5773c87ef77e8d504a03443fc92db83c769"
+  },
+  {
+    "name": "spice-up-git",
+    "version": "1.8.0+4+ga262d29-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "spice-up",
+        "name": "spice-up"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c1767968d89e4593b2aa16e16330cf087748a0520df0891e195697562bee0f6"
+  },
+  {
+    "name": "ykdl-git",
+    "version": "1.6.3.r124.61fddd5-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ykdl",
+        "name": "ykdl"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c1aa8c22b871e9db36257bb74a0f4736fc59b6ebc89e181099068358d40b562"
+  },
+  {
+    "name": "vim-purescript-git",
+    "version": "17.92dd6bc-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "vim-idris",
+        "name": "vim-idris"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c2eee9d2dbd800a4b2d56272246467c49359d3640e765d136f8b7a8c47b8e98"
+  },
+  {
+    "name": "lib32-libappindicator",
+    "version": "12.10.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lib32-libappindicator-gtk3",
+        "name": "lib32-libappindicator-gtk3"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c31d9430e87a080610740948c680e6178b51931c109f750d0416f6be72ba3ea"
+  },
+  {
+    "name": "python-gwebsockets-git",
+    "version": "v0.7-5",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-gwebsockets",
+        "name": "python-gwebsockets"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c4116d7df4ab210bab3476205927038030c0ad77bc7c38158cb2c5ed1373a5a"
+  },
+  {
+    "name": "gajimbo-git",
+    "version": "1.1.92.1.g5f0508c31-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "gajim",
+        "name": "gajim"
+      },
+      {
+        "entry": "gajim-hg",
+        "name": "gajim-hg"
+      },
+      {
+        "entry": "gajim-svn",
+        "name": "gajim-svn"
+      },
+      {
+        "entry": "gajim-git",
+        "name": "gajim-git"
+      }
+    ],
+    "absent": [
+      "gajim-hg",
+      "gajim-svn"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0c440c7e788ae16ba3120f1bfb10fcfc7474a907dfa9bac74e47a75b5fac5c4d"
+  },
+  {
+    "name": "noto-fonts-sc-vf",
+    "version": "20220126-5",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "noto-fonts-cjk",
+        "name": "noto-fonts-cjk"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c62e652488d5606ceec7de698de9264bcc9ac1776d92ae74d94299d91a5c661"
+  },
+  {
+    "name": "emacs-onedark-theme-git",
+    "version": "r160.b34b62e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "emacs-onedark-theme",
+        "name": "emacs-onedark-theme"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c6b331d19a80d512942ee4c9e9e7fdc263911d8d7b1f7de4d104ee7a5da777a"
+  },
+  {
+    "name": "amule-daemon-git",
+    "version": "latest-7",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "amule",
+        "name": "amule"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0c6cc8bd413727b7d97e2ce21005fd69e0c0179fcfb9ba09fb30ee32a232a44c"
+  },
+  {
+    "name": "cmtp-responder-git",
+    "version": "r244.a10d015c37-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "cmtp-responder",
+        "name": "cmtp-responder"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cb09dc76d1ce21f77ffbd66ee1244ca0357d5170b19a9a379690d14241fa85b"
+  },
+  {
+    "name": "duviz-git",
+    "version": "3.2.0.r12.g7e30b21-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "duviz",
+        "name": "duviz"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cb11a17e66092f2634f87b4391853d88ede34540387b1faa64607c292fbeb67"
+  },
+  {
+    "name": "arcanist-stable-git",
+    "version": "r2388.ccd39feb-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "arcanist",
+        "name": "arcanist"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cb85e4c1b64d4831f9e48c1e419f5397100cb26ec8b0e868996ebffb27aa7a6"
+  },
+  {
+    "name": "elementary-iridium",
+    "version": "1.9.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "com.github.avojak.iridium",
+        "name": "com.github.avojak.iridium"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cc0ba3d0b09656536ba461f62bd634f86f154d3c904b283771996aad1d67d37"
+  },
+  {
+    "name": "acarsserv-git",
+    "version": "r7.6ce3128-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "acarsserv",
+        "name": "acarsserv"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cf34377fa314c8f350a9c87d489a7ac7ae18fc4c41017835ff97719bdf70fda"
+  },
+  {
+    "name": "sprycloud-client-git",
+    "version": "3.1.3.spry.r1.r0.gb222910e0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sprycloud-client",
+        "name": "sprycloud-client"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0cf989ff863a3b6101e8e46da3eaee586c595f9dd326597c5eeb7cef5ee1db7d"
+  },
+  {
+    "name": "python-montagepy-git",
+    "version": "6.1+r414+ga8bde0bef-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-montagepy",
+        "name": "python-montagepy"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d1eeab6757ca1ec64f29937cc8c885fe1c80efc48c8df3218476cc5479e3770"
+  },
+  {
+    "name": "pdlist-git",
+    "version": "r28.b7b449e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "pdlist",
+        "name": "pdlist"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d23e9a73fb73d5c949a0133ceae386fdfe5d1f2ef5f664f942dd85f609d7ff6"
+  },
+  {
+    "name": "scangearmp-mp640series",
+    "version": "1.40-11",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "scangearmp-mp640",
+        "name": "scangearmp-mp640"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d3b88d8a20d7eea562d32b500fe06924b7a90fd8b1b4cece48ef2ee5a259936"
+  },
+  {
+    "name": "lua52-sec-git",
+    "version": "0.7alpha.r9.gfbbaa86-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "lua52-sec",
+        "name": "lua52-sec"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d4809c12ea2f5d8b6da186cf226350ee96b5e530571ec8315fad8a30389f1c8"
+  },
+  {
+    "name": "gossip-unstable-git",
+    "version": "0.11.0.unstable.r3151.20240422.084b21b3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gossip",
+        "name": "gossip"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d4957f166d12b4c1544560e239a09ecfafaae60bd656d844fddeb917df7b416"
+  },
+  {
+    "name": "btrbk-pac-git",
+    "version": "r35.d0e14d1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "btrbk-pac",
+        "name": "btrbk-pac"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d4f0584821ff77c559d121e50009a097b8d7045ae2a0364abf9c2584ac2ce4c"
+  },
+  {
+    "name": "tesseract-data-ita-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-ita",
+        "name": "tesseract-data-ita"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d51825331885aca8ebc9e23c0f964a98a7ea6e698da6ee4a6edd7aaaabe263e"
+  },
+  {
+    "name": "otf-fura-mono-powerline-git",
+    "version": "r100.a44abd0-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "powerline-fonts",
+        "name": "powerline-fonts"
+      },
+      {
+        "entry": "powerline-fonts-git",
+        "name": "powerline-fonts-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d55f342de41a2a991d1c6de5625e88b8383128ccec044f6a3da951f29892b7f"
+  },
+  {
+    "name": "chromap-bin",
+    "version": "0.2.7-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "chromap",
+        "name": "chromap"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d59e89892d6312131763873ba01261b17ad1c116ef892316486be0d29272ff6"
+  },
+  {
+    "name": "obs-websocket-git",
+    "version": "r665.a25427c-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "obs-websocket",
+        "name": "obs-websocket"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d5b037419fd50ca36371f325d1886d9cf61d6bd08cc654a8b83bf997ff6462e"
+  },
+  {
+    "name": "llm-clblast-git",
+    "version": "0.1.1.r592.g9376078-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "llm",
+        "name": "llm"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d6c762e07951dbd28d70ce9e362c50b1f6797c86cc84976769095c02e9c1aae"
+  },
+  {
+    "name": "python-blobfile-git",
+    "version": "2.1.0+11.r640.20240516.dd9459f-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-blobfile",
+        "name": "python-blobfile"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d70bca194e3aa96380458e6a087ccd8b294e8fb616d0ab68839a4966d460653"
+  },
+  {
+    "name": "evernote-for-linux-bin",
+    "version": "10.60.4-2",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "evernote-for-linux",
+        "name": "evernote-for-linux"
+      },
+      {
+        "entry": "evernote",
+        "name": "evernote"
+      }
+    ],
+    "absent": [
+      "evernote-for-linux"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0d7a941b70020f6d118870b97994cba8bdf2c59909e3804b1b86298202fd8d34"
+  },
+  {
+    "name": "bililocal-osx-git",
+    "version": "544.95dab3b-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "bililocal-osx",
+        "name": "bililocal-osx"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d8ad29608b0d848202dc89b23da81b7e8285348ad89da9b2beb1bd3caf21a5a"
+  },
+  {
+    "name": "libnsl-git",
+    "version": "1.3.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "libnsl",
+        "name": "libnsl"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d93315814c532d34e8be7939c6a72f7ed0f67418cb11c57bafdec01136aee44"
+  },
+  {
+    "name": "mxnet-git",
+    "version": "2.0.0.r11770.7d84b59845-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mxnet",
+        "name": "mxnet"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d944c79d03ccf1327cf620bcf943fe25f533f31395edc480b7d0efebd0ec9a2"
+  },
+  {
+    "name": "wayclip-git",
+    "version": "0.1.r9.9bc59e2-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "wayclip",
+        "name": "wayclip"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d94e3256e2f329e646572ebfd70a27da9b0dcb7bea242a24b5b95eb40bc0160"
+  },
+  {
+    "name": "tesseract-data-fry-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-fry",
+        "name": "tesseract-data-fry"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0d9b709ee6837e9c6039792068dca86354fab321ed1b40a66885513a24e59416"
+  }
+]

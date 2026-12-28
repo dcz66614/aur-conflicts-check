@@ -1,0 +1,26 @@
+[
+  {
+    "name": "gosearch-git",
+    "exact": true
+  },
+  {
+    "name": "youtube-tui-nodefaults-bin",
+    "exact": true
+  },
+  {
+    "name": "yajsv-bin",
+    "exact": true
+  },
+  {
+    "name": "videosubfinder-git",
+    "exact": true
+  },
+  {
+    "name": "tesseract-data-fin-git",
+    "exact": true
+  },
+  {
+    "name": "pylote-git",
+    "exact": true
+  }
+]

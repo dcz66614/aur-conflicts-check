@@ -1,0 +1,15 @@
+{
+  "main_F": 24,
+  "main_N": 215,
+  "main_U": 1,
+  "main_conclusive": 239,
+  "main_bounds": [
+    "24/240",
+    "25/240"
+  ],
+  "main_sensitivity_F": 24,
+  "main_supported": 304,
+  "main_absent_entries": 33,
+  "census_F": 503,
+  "census_n": 4871
+}

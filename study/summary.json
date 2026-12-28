@@ -1,0 +1,52 @@
+{
+  "mods_aur_records": 131732,
+  "universe": 182063,
+  "official": {
+    "core": [
+      300,
+      352
+    ],
+    "extra": [
+      15362,
+      7068
+    ],
+    "multilib": [
+      184,
+      177
+    ]
+  },
+  "declarants": 4871,
+  "additional_pool": 4835,
+  "pilot_F": 6,
+  "pilot_N": 30,
+  "pilot_U": 0,
+  "conclusive": 36,
+  "bounds": [
+    "6/36",
+    "6/36"
+  ],
+  "sensitivity_F": 6,
+  "supported_entries": 45,
+  "absent_entries": 6,
+  "controls": "12/12",
+  "replay": "6/6",
+  "sources": {
+    "aur-meta.json.gz": {
+      "sha256": "ae073f3a2cd66213fba10a8409cb2d5f78042ea21773f0e567e1a6205dfe2d8c",
+      "bytes": 15668102
+    },
+    "core.db": {
+      "sha256": "0afbb43cfc04b4d676e626015756d2f7af6dc87c418e4f00c5d622859e9396c2",
+      "bytes": 131635
+    },
+    "extra.db": {
+      "sha256": "a24b44097c1a33ba489af1baf26b1558426cf0107edcb5832fb70df85b6ca0ad",
+      "bytes": 9188987
+    },
+    "multilib.db": {
+      "sha256": "b3084b83f29a348824fb7d66eae7be1283485bef7710042b9b4109a836fd0567",
+      "bytes": 86436
+    }
+  },
+  "GO": true
+}

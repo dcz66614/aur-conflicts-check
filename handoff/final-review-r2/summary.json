@@ -1,0 +1,118 @@
+{
+ "artifact": "aur-conflicts-check (src/aur_conflicts_check.py), supplied snapshot only, single-package + orphan aggregate, fail-closed",
+ "census": {
+  "F": 503,
+  "n": 4871
+ },
+ "census_descriptive": {
+  "F": 503,
+  "N": 4362,
+  "U": 8,
+  "absent_entries": 630,
+  "bounds": [
+   "503/4871",
+   "511/4871"
+  ],
+  "n": 4871,
+  "n_epoch_fixed": 4873,
+  "note": "epoch-fixed r2 recount; frozen strict census was N4360/entries6180, F503 unchanged; same snapshot, includes pilot and main",
+  "rate_F": "503/4871",
+  "rate_F_percent": 10.3,
+  "sensitivity_F_non_soname": 503,
+  "supported_entries": 6182
+ },
+ "estimand": "orphaned (Maintainer null) AUR Conflicts declarants in the frozen snapshot only; not AUR-wide, not prevalence over time",
+ "main": {
+  "F": 24,
+  "N": 215,
+  "U": 1,
+  "absent_entries": 33,
+  "bounds": [
+   "24/240",
+   "25/240"
+  ],
+  "conclusive": 239,
+  "positions": "hash-order 37-276, pilot not pooled",
+  "rate_F": "24/240",
+  "rate_F_percent": 10.0,
+  "sensitivity_F_non_soname": 24,
+  "supported_entries": 304,
+  "wilson95": [
+   0.0681,
+   0.1445
+  ],
+  "wilson_note": "model-based reordering uncertainty over the frozen frame only"
+ },
+ "maintained_baseline_census": {
+  "F": 4628,
+  "N": 41023,
+  "U": 79,
+  "n": 45730,
+  "note": "epoch-fixed, same snapshot/classifier; orphan rate 503/4871=10.3% is not materially above maintained baseline",
+  "rate_F_percent": 10.1
+ },
+ "paper_pdf": "plain matplotlib render of paper.tex (no pdflatex in environment), disclosed",
+ "pilot": {
+  "F": 6,
+  "GO": true,
+  "N": 30,
+  "U": 0,
+  "absent_entries": 6,
+  "bounds": [
+   "6/36",
+   "6/36"
+  ],
+  "conclusive": 36,
+  "controls": "12/12",
+  "positions": "hash-order 1-36",
+  "replay": "6/6",
+  "sensitivity_F_non_soname": 6,
+  "supported_entries": 45
+ },
+ "protocol_sha256": "37f71e0055834b9874993cc0ff24e6708990e50c9857e99035ea7ea65f7f510c",
+ "snapshot": {
+  "additional_pool_after_pilot": 4835,
+  "aur_meta_sha256": "ae073f3a2cd66213fba10a8409cb2d5f78042ea21773f0e567e1a6205dfe2d8c",
+  "aur_records": 131732,
+  "declarants": 4871,
+  "official": {
+   "core": [
+    300,
+    352
+   ],
+   "extra": [
+    15362,
+    7068
+   ],
+   "multilib": [
+    184,
+    177
+   ]
+  },
+  "official_note": "same-day P146 snapshot reused (mirror download stalled, disclosed); hashes identical to P146",
+  "universe_names_provides": 182063,
+  "universe_names_provides_epoch_fixed": 182068
+ },
+ "study": "P175 orphaned AUR Conflicts target absent, frozen 2026-12-27 snapshot",
+ "taxonomy_main_F": {
+  "absent_distinct": 33,
+  "absent_entries": 33,
+  "absent_in_own_depends": 0,
+  "absent_in_own_optdepends": 0,
+  "absent_in_own_provides": 0,
+  "absent_in_own_replaces": 3,
+  "case_variant": 0,
+  "f_distinct_packagebases": 24,
+  "f_units": 24,
+  "group_name": 0,
+  "loose_provides_only": 0,
+  "main_distinct_packagebases": 230,
+  "non_stem_entries": 15,
+  "packagebase_only": 0,
+  "replaces_flip_units_if_counted_as_provider": 5,
+  "replaces_note": "replaces+conflicts vs old name is usually rename/migration semantics; sensitivity excluding replaces-only units main 19/240 pilot 5/36",
+  "replaces_only_entries": 6,
+  "soname": 0,
+  "stem_variant_entries": 18
+ }
+}

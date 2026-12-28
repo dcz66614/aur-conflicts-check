@@ -1,0 +1,590 @@
+[
+  {
+    "name": "gosearch-git",
+    "version": "0.1.r21.518ad3c-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gosearch",
+        "name": "gosearch"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00010ce412c5edd560c4b3df4da3821f255cc50a7a8088c5faf0b9845ec90500"
+  },
+  {
+    "name": "youtube-tui-nodefaults-bin",
+    "version": "0.8.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "youtube-tui",
+        "name": "youtube-tui"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0003e2e1e52bede701b05e0026fad83f9a154e688a15be997783210eec808834"
+  },
+  {
+    "name": "yajsv-bin",
+    "version": "1.4.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yajsv",
+        "name": "yajsv"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "000e360a43065b3dabbc6f6310a8c866c38dbb0c62ec598d1d539790511168b4"
+  },
+  {
+    "name": "videosubfinder-git",
+    "version": "r205.d6ca256-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "videosubfinder",
+        "name": "videosubfinder"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "001934af62ece6699497fda41785ebebf98cb197d8722441e83e8e0c4f71aea7"
+  },
+  {
+    "name": "tesseract-data-fin-git",
+    "version": "4.1.0.r0.g4767ea9-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tesseract-data-fin",
+        "name": "tesseract-data-fin"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "003b659988515617bacc780a7b69270255ed91d0ac089dcfc2b3edc342d09db4"
+  },
+  {
+    "name": "pylote-git",
+    "version": "r186.981d39e-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "pylote",
+        "name": "pylote"
+      }
+    ],
+    "absent": [
+      "pylote"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0043f3e3e5631eb0fca72f0269b28608b9082bb7e5386706843013d0e7d3dd96"
+  },
+  {
+    "name": "corepad-git",
+    "version": "2.8.0.r9.71d8b83-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "corepad",
+        "name": "corepad"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "004d6c5b94584947ace9300f63d6ec421b686a05aa6c15fa91ec1e4aee04026c"
+  },
+  {
+    "name": "meeters-bin",
+    "version": "1.8.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "meeters",
+        "name": "meeters"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "005866b0f94102e7ab8e2c59eb9b4f7268df86ab4c1e5f3f434a453b79568bda"
+  },
+  {
+    "name": "binfetch-git",
+    "version": "0.1.r23.g0acd7be-2",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "binfetch",
+        "name": "binfetch"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00596dc76e704b793b70e293330592dabf3306c9d5372fcbdc2638aec07794b4"
+  },
+  {
+    "name": "python-telegram-bot-git",
+    "version": "1:20.0a0.r5.23ed0880-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-telegram-bot",
+        "name": "python-telegram-bot"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "005db202cd5ac7b0dddc7e32a9716d4376e2e8bc4bb216436bbacb6b3ec682f9"
+  },
+  {
+    "name": "astra3dengine-git",
+    "version": "v0.0.1.beta.5.r4.g2b93bf7-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "astra3dengine",
+        "name": "astra3dengine"
+      },
+      {
+        "entry": "astra3dengine-bin",
+        "name": "astra3dengine-bin"
+      }
+    ],
+    "absent": [
+      "astra3dengine-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "006954d0b35ebd48ef792b07cc6d2dbb4737a743031b5624c243ed63e9ab8e7e"
+  },
+  {
+    "name": "python-factoriolib",
+    "version": "0.0.2-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "python-factoriolib-git",
+        "name": "python-factoriolib-git"
+      }
+    ],
+    "absent": [
+      "python-factoriolib-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "006e1e6e528766c0ade9c3b484bbae37de5943f1bd855202222e5605f26b6740"
+  },
+  {
+    "name": "silentarmy-nvmod-git",
+    "version": "v5.29.g016f8e8-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "silentarmy",
+        "name": "silentarmy"
+      },
+      {
+        "entry": "silentarmy-git",
+        "name": "silentarmy-git"
+      }
+    ],
+    "absent": [
+      "silentarmy-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "006f7abf834e8f79ea1defb8fe39a506b725d5ebb29b69369a5a728f3a2bb9d4"
+  },
+  {
+    "name": "cloudshack-git",
+    "version": "20170708-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "cloudshack",
+        "name": "cloudshack"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "008e12380a3bb9b592504e8933328064d4a07290e60fac3e74b4a830ed36ec4c"
+  },
+  {
+    "name": "yorick-imutil-git",
+    "version": "20201115-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "yorick-imutil",
+        "name": "yorick-imutil"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00997a6bcdc8ee0b5c7ea3888c9b8a8183978432f0a939e60ceed526e29eaa32"
+  },
+  {
+    "name": "mingw-w64-win-iconv",
+    "version": "0.0.8-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "mingw-w64-libiconv",
+        "name": "mingw-w64-libiconv"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "009c6dc173e40803d420598eb52b60b63baf97e795950a599741342a6ef80d95"
+  },
+  {
+    "name": "cpu-g-git",
+    "version": "0.16.3.1ubuntu1.r83.83a9942-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "cpu-g",
+        "name": "cpu-g"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00a7cd45b6f5ba891d38c7022ec199efb7c148c236684169c05d4e248600638b"
+  },
+  {
+    "name": "guacamole-server-git",
+    "version": "0.9.14.r169.gc120aa02-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "guacamole-sever",
+        "name": "guacamole-sever"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00d54c5ed3b16503550ea492108520f19a99e349673abe7ef3bc84c727561db1"
+  },
+  {
+    "name": "xp-pen-tablet-systemlibs",
+    "version": "3.4.9.231023-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "xp-pen-tablet",
+        "name": "xp-pen-tablet"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00d9fef9cf38868c06f855e8bc29f246425e45d7c68c5f25cbeb350d427a807c"
+  },
+  {
+    "name": "cpp-jwt",
+    "version": "1.5.1-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "cpp-jwt-git",
+        "name": "cpp-jwt-git"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00dcea9d051be2f740ba038b871d7729d7eb524f3d455f4c1af76c7d45226b1e"
+  },
+  {
+    "name": "sonarlint-ls-bin",
+    "version": "5.7.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "sonarlint-ls",
+        "name": "sonarlint-ls"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00e0f822aba4571b92b58e401884f0abf9bdb458f3cda32fa74e9da6b821ea40"
+  },
+  {
+    "name": "tree-sitter-bibtex-git",
+    "version": "r8.ccfd77d-3",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "tree-sitter-bibtex",
+        "name": "tree-sitter-bibtex"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00e31f0c96623de109a001fde8e126a5f223092da8a1a0e69fe200e239923f99"
+  },
+  {
+    "name": "coreuniverse-git",
+    "version": "2.8.0.r2.abec8fe-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "coreuniverse",
+        "name": "coreuniverse"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00e47085a93a364eac35b5b72702ac521eeee4c66550e3d4d57e6903395501f8"
+  },
+  {
+    "name": "nyx-git",
+    "version": "2.1.0+19+g58771d5-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "nyx",
+        "name": "nyx"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "00f1574b4d0bec039a5364d781acb515237613e678eb0bb1cfd62388b21e88cb"
+  },
+  {
+    "name": "python-ddns",
+    "version": "2.12.0-2",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "ddns",
+        "name": "ddns"
+      },
+      {
+        "entry": "newfuture-ddns-bin",
+        "name": "newfuture-ddns-bin"
+      },
+      {
+        "entry": "python-dnspython",
+        "name": "python-dnspython"
+      }
+    ],
+    "absent": [
+      "newfuture-ddns-bin"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "0113a1f5a7c6a89893daa350fe01a648b57b4006b5884bfb182b5804adcd396f"
+  },
+  {
+    "name": "acme-dns-client-bin",
+    "version": "0.3-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "acme-dns-client",
+        "name": "acme-dns-client"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "012258ad8f01bd7f39217d1ad0eb68a130ce6a58ebccf73a0c915a94b9223755"
+  },
+  {
+    "name": "kr-git",
+    "version": "r512.598fd9c-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kr",
+        "name": "kr"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "013a5063f610ef0a4acc70def00bb7ba0daa4d95922ea44105b62dd767632789"
+  },
+  {
+    "name": "whispers-cuda-bin",
+    "version": "0.2.4-1",
+    "class": "F",
+    "supported": [
+      {
+        "entry": "whispers",
+        "name": "whispers"
+      },
+      {
+        "entry": "whispers-bin",
+        "name": "whispers-bin"
+      },
+      {
+        "entry": "whispers-git",
+        "name": "whispers-git"
+      },
+      {
+        "entry": "whispers-cuda-git",
+        "name": "whispers-cuda-git"
+      },
+      {
+        "entry": "whispers-vulkan-bin",
+        "name": "whispers-vulkan-bin"
+      },
+      {
+        "entry": "whispers-vulkan-git",
+        "name": "whispers-vulkan-git"
+      }
+    ],
+    "absent": [
+      "whispers-vulkan-git"
+    ],
+    "unsupported": 0,
+    "sens_F": true,
+    "hash": "013ebc46ea125a27b2d730c831883a31b4585a33f15459edca3ffaccaad420c1"
+  },
+  {
+    "name": "git-tui-git",
+    "version": "1.2.0.r0.g2809b5c-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "git-tui",
+        "name": "git-tui"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01400eebc9475a799a7bc1e6fb7762e5f6ad39d68287e6be26e685b3116e096b"
+  },
+  {
+    "name": "frangipanni-bin",
+    "version": "0.5.0-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "frangipanni",
+        "name": "frangipanni"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "0143e36fe5cbe8e13a1174abbd7ff9de32c19e5b117a70a15ac304ca5e9d2d5f"
+  },
+  {
+    "name": "python-django-haystack-git",
+    "version": "1:v3.2.1+4+g8ca77121-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "python-django-haystack",
+        "name": "python-django-haystack"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01474cb66b717960165ca51c56311b0f5721c7b707efde495891a856b8f3a510"
+  },
+  {
+    "name": "rust-qt-binding-generator-git",
+    "version": "r365.41713b4-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "rust-qt-binding-generator",
+        "name": "rust-qt-binding-generator"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "014d879b1a08f231fed9f7e24e40f97e7e34f16bc335a09a501f407ba2814fe8"
+  },
+  {
+    "name": "ssh-tools-git",
+    "version": "1.6.r6.gfba194d-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "ssh-tools",
+        "name": "ssh-tools"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "015b9236db25c41a535c8b8ff41fe3dd4ed262c8c7ec0cdecd08c612419eb46b"
+  },
+  {
+    "name": "kmoretools-git",
+    "version": "v5.102.0.r34.g31399a2e-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "kmoretools",
+        "name": "kmoretools"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01632a42269673b4477f42ccc8068f2b959f015cc90de8efb961f595eb6c4eee"
+  },
+  {
+    "name": "paper-soccer-git",
+    "version": "1.0.1.r0.gdcaeb4e-4",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "paper-soccer",
+        "name": "paper-soccer"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "016d9fa1114fbc2c4c75def0745499ccf843b979e9decb198ddfa4fe98606ae3"
+  },
+  {
+    "name": "gst-devtools-git",
+    "version": "1.24.0.r37.g95bafc4934-1",
+    "class": "N",
+    "supported": [
+      {
+        "entry": "gst-devtools",
+        "name": "gst-devtools"
+      }
+    ],
+    "absent": [],
+    "unsupported": 0,
+    "sens_F": false,
+    "hash": "01751b594fbb3fef068117df6830f9d56648ba5f8d6db792029bd648fdeca0f0"
+  }
+]

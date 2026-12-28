@@ -1,0 +1,98 @@
+[
+  {
+    "entries": [
+      "git"
+    ],
+    "expected": "N",
+    "got": "N",
+    "pass": true
+  },
+  {
+    "entries": [
+      "gone-xyz"
+    ],
+    "expected": "F",
+    "got": "F",
+    "pass": true
+  },
+  {
+    "entries": [
+      "python>=3.10"
+    ],
+    "expected": "N",
+    "got": "N",
+    "pass": true
+  },
+  {
+    "entries": [
+      "java-runtime"
+    ],
+    "expected": "N",
+    "got": "N",
+    "pass": true
+  },
+  {
+    "entries": [
+      "gone<2"
+    ],
+    "expected": "F",
+    "got": "F",
+    "pass": true
+  },
+  {
+    "entries": [
+      "Bad Name!"
+    ],
+    "expected": "NOT_DECLARANT",
+    "got": "NOT_DECLARANT",
+    "pass": true
+  },
+  {
+    "entries": [
+      "git",
+      "Bad!"
+    ],
+    "expected": "U",
+    "got": "U",
+    "pass": true
+  },
+  {
+    "entries": [
+      "selfpkg"
+    ],
+    "expected": "NOT_DECLARANT",
+    "got": "NOT_DECLARANT",
+    "pass": true
+  },
+  {
+    "entries": [],
+    "expected": "NOT_DECLARANT",
+    "got": "NOT_DECLARANT",
+    "pass": true
+  },
+  {
+    "entries": [
+      "git",
+      "gone"
+    ],
+    "expected": "F",
+    "got": "F",
+    "pass": true
+  },
+  {
+    "entries": [
+      "python=3.12"
+    ],
+    "expected": "N",
+    "got": "N",
+    "pass": true
+  },
+  {
+    "entries": [
+      "libfoo.so=1"
+    ],
+    "expected": "F",
+    "got": "F",
+    "pass": true
+  }
+]
